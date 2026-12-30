@@ -1,0 +1,565 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 433.916765 217.666953" role="img" aria-label="Left: continuous adjoint PRC and scaled dPRC on the Stuart–Landau cycle. Right: transverse modes of the converged period-4pi doubled orbit." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_cycles_pd_prc-figure_1">
+  <g id="tut_cycles_pd_prc-patch_1">
+   <path d="M 0 217.666953  L 433.916765 217.666953  L 433.916765 0  L 0 0  L 0 217.666953  z " fill="none" />
+  </g>
+  <g id="tut_cycles_pd_prc-axes_1">
+   <g id="tut_cycles_pd_prc-patch_2">
+    <path d="M 37.528281 186.210703  L 200.656196 186.210703  L 200.656196 40.670703  L 37.528281 40.670703  L 37.528281 186.210703  z " fill="none" />
+   </g>
+   <g id="tut_cycles_pd_prc-line2d_1">
+    <path d="M 37.528281 113.440703  L 200.656196 113.440703  " clip-path="url(#tut_cycles_pd_prc-p0a77e1292f)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_cycles_pd_prc-matplotlib.axis_1">
+    <g id="tut_cycles_pd_prc-xtick_1">
+     <g id="tut_cycles_pd_prc-line2d_2">
+      <defs>
+       <path id="tut_cycles_pd_prc-m9e195bceae" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="37.528281" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_1">
+      <g transform="translate(31.048281 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_cycles_pd_prc-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="tut_cycles_pd_prc-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_2">
+     <g id="tut_cycles_pd_prc-line2d_3">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="78.31026" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_2">
+      <g transform="translate(71.83026 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_cycles_pd_prc-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+        <path id="tut_cycles_pd_prc-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_3">
+     <g id="tut_cycles_pd_prc-line2d_4">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="119.092238" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_3">
+      <g transform="translate(112.612238 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_4">
+     <g id="tut_cycles_pd_prc-line2d_5">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="159.874217" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_4">
+      <g transform="translate(153.394217 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_cycles_pd_prc-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_5">
+     <g id="tut_cycles_pd_prc-line2d_6">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="200.656196" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_5">
+      <g transform="translate(194.176196 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_cycles_pd_prc-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-31" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-text_6">
+     <g transform="translate(104.287238 210.448672) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineOI-3c4" d="M 1088 262  C 1088 6 1222 -77 1472 -77  C 1734 -77 2035 160 2298 442  L 2214 557  C 1907 288 1734 262 1626 262  C 1542 262 1504 314 1504 435  C 1504 640 1715 1395 2003 2310  L 2675 2310  C 2893 2310 3027 2451 3187 2669  L 3136 2746  L 1370 2746  C 992 2746 710 2182 589 1843  L 717 1811  C 941 2202 1037 2310 1331 2310  L 1664 2310  C 1606 2144 1088 614 1088 262  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-68" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-61" transform="translate(107.899979 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-73" transform="translate(153.599976 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(192.59996 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(237.299957 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(262.299942 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-3c4" transform="translate(287.299927 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_cycles_pd_prc-matplotlib.axis_2">
+    <g id="tut_cycles_pd_prc-ytick_1">
+     <g id="tut_cycles_pd_prc-line2d_7">
+      <defs>
+       <path id="tut_cycles_pd_prc-m566f456418" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m566f456418" x="37.528281" y="163.056612" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_7">
+      <g transform="translate(17.428281 165.848487) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_cycles_pd_prc-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-ytick_2">
+     <g id="tut_cycles_pd_prc-line2d_8">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m566f456418" x="37.528281" y="113.440703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_8">
+      <g transform="translate(21.828281 116.232578) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-ytick_3">
+     <g id="tut_cycles_pd_prc-line2d_9">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m566f456418" x="37.528281" y="63.824794" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_9">
+      <g transform="translate(21.828281 66.616669) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-text_10">
+     <g transform="translate(11.321719 132.884219) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-53" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(48.499985 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6e" transform="translate(93.199982 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-73" transform="translate(147.399979 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(186.399963 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-74" transform="translate(213.499954 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(245.099945 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-76" transform="translate(272.199936 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(321.899933 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-74" transform="translate(348.999924 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-79" transform="translate(380.599915 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_cycles_pd_prc-line2d_10">
+    <path d="M 37.528281 113.440703  L 38.393757 115.645587  L 40.235956 120.327546  L 42.626029 126.346815  L 45.016101 132.256785  L 46.8583 136.70584  L 47.723776 138.756952  L 48.589252 140.779934  L 50.431451 144.982011  L 52.821523 150.194199  L 55.211596 155.095132  L 57.053795 158.633954  L 57.919271 160.219031  L 58.784746 161.75213  L 60.626945 164.834598  L 63.017018 168.446197  L 65.407091 171.591969  L 67.24929 173.681805  L 68.114765 174.559534  L 68.980241 175.36935  L 70.82244 176.862931  L 73.212513 178.324108  L 75.602585 179.235804  L 77.444784 179.558495  L 78.31026 179.595249  L 79.175736 179.558495  L 81.017934 179.235804  L 83.408007 178.324108  L 85.79808 176.862931  L 87.640279 175.36935  L 88.505754 174.559534  L 89.37123 173.681805  L 91.213429 171.591969  L 93.603502 168.446197  L 95.993574 164.834598  L 97.835773 161.75213  L 98.701249 160.219031  L 99.566725 158.633954  L 101.408924 155.095132  L 103.798996 150.194199  L 106.189069 144.982011  L 108.031268 140.779934  L 108.896744 138.756952  L 109.762219 136.70584  L 111.604418 132.256785  L 113.994491 126.346815  L 116.384564 120.327546  L 118.226763 115.645587  L 119.092238 113.440703  L 119.957714 111.235819  L 121.799913 106.55386  L 124.189986 100.534592  L 126.580058 94.624622  L 128.422257 90.175567  L 129.287733 88.124455  L 130.153209 86.101473  L 131.995408 81.899395  L 134.38548 76.687207  L 136.775553 71.786275  L 138.617752 68.247453  L 139.483228 66.662375  L 140.348703 65.129276  L 142.190902 62.046808  L 144.580975 58.435209  L 146.971048 55.289437  L 148.813247 53.199601  L 149.678722 52.321873  L 150.544198 51.512056  L 152.386397 50.018476  L 154.77647 48.557299  L 157.166542 47.645602  L 159.008741 47.322911  L 159.874217 47.286158  L 160.739693 47.322911  L 162.581892 47.645602  L 164.971964 48.557299  L 167.362037 50.018476  L 169.204236 51.512056  L 170.069712 52.321873  L 170.935187 53.199601  L 172.777386 55.289437  L 175.167459 58.435209  L 177.557532 62.046808  L 179.399731 65.129276  L 180.265206 66.662375  L 181.130682 68.247453  L 182.972881 71.786275  L 185.362954 76.687207  L 187.753026 81.899395  L 189.595225 86.101473  L 190.460701 88.124455  L 191.326177 90.175567  L 193.168376 94.624622  L 195.558448 100.534592  L 197.948521 106.55386  L 199.79072 111.235819  L 200.656196 113.440703  " clip-path="url(#tut_cycles_pd_prc-p0a77e1292f)" fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+   </g>
+   <g id="tut_cycles_pd_prc-line2d_11">
+    <path d="M 37.528281 179.595249  L 38.393757 179.558495  L 40.235956 179.235804  L 42.626029 178.324108  L 45.016101 176.862931  L 46.8583 175.36935  L 47.723776 174.559534  L 48.589252 173.681805  L 50.431451 171.591969  L 52.821523 168.446197  L 55.211596 164.834598  L 57.053795 161.75213  L 57.919271 160.219031  L 58.784746 158.633954  L 60.626945 155.095132  L 63.017018 150.194199  L 65.407091 144.982011  L 67.24929 140.779934  L 68.114765 138.756952  L 68.980241 136.70584  L 70.82244 132.256785  L 73.212513 126.346815  L 75.602585 120.327546  L 77.444784 115.645587  L 78.31026 113.440703  L 79.175736 111.235819  L 81.017934 106.55386  L 83.408007 100.534592  L 85.79808 94.624622  L 87.640279 90.175567  L 88.505754 88.124455  L 89.37123 86.101473  L 91.213429 81.899395  L 93.603502 76.687207  L 95.993574 71.786275  L 97.835773 68.247453  L 98.701249 66.662375  L 99.566725 65.129276  L 101.408924 62.046808  L 103.798996 58.435209  L 106.189069 55.289437  L 108.031268 53.199601  L 108.896744 52.321873  L 109.762219 51.512056  L 111.604418 50.018476  L 113.994491 48.557299  L 116.384564 47.645602  L 118.226763 47.322911  L 119.092238 47.286158  L 119.957714 47.322911  L 121.799913 47.645602  L 124.189986 48.557299  L 126.580058 50.018476  L 128.422257 51.512056  L 129.287733 52.321873  L 130.153209 53.199601  L 131.995408 55.289437  L 134.38548 58.435209  L 136.775553 62.046808  L 138.617752 65.129276  L 139.483228 66.662375  L 140.348703 68.247453  L 142.190902 71.786275  L 144.580975 76.687207  L 146.971048 81.899395  L 148.813247 86.101473  L 149.678722 88.124455  L 150.544198 90.175567  L 152.386397 94.624622  L 154.77647 100.534592  L 157.166542 106.55386  L 159.008741 111.235819  L 159.874217 113.440703  L 160.739693 115.645587  L 162.581892 120.327546  L 164.971964 126.346815  L 167.362037 132.256785  L 169.204236 136.70584  L 170.069712 138.756952  L 170.935187 140.779934  L 172.777386 144.982011  L 175.167459 150.194199  L 177.557532 155.095132  L 179.399731 158.633954  L 180.265206 160.219031  L 181.130682 161.75213  L 182.972881 164.834598  L 185.362954 168.446197  L 187.753026 171.591969  L 189.595225 173.681805  L 190.460701 174.559534  L 191.326177 175.36935  L 193.168376 176.862931  L 195.558448 178.324108  L 197.948521 179.235804  L 199.79072 179.558495  L 200.656196 179.595249  " clip-path="url(#tut_cycles_pd_prc-p0a77e1292f)" fill="none" stroke-dasharray="7.25,2.9" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.45" />
+   </g>
+   <g id="tut_cycles_pd_prc-patch_3">
+    <path d="M 37.528281 186.210703  L 37.528281 40.670703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_cycles_pd_prc-patch_4">
+    <path d="M 37.528281 186.210703  L 200.656196 186.210703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_cycles_pd_prc-text_11">
+    <g transform="translate(37.528281 11.670703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_cycles_pd_prc-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="tut_cycles_pd_prc-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="tut_cycles_pd_prc-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+      <path id="tut_cycles_pd_prc-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+      <path id="tut_cycles_pd_prc-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-28" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-50" transform="translate(155.299942 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-52" transform="translate(209.399933 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-43" transform="translate(268.09993 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(332.699921 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-61" transform="translate(357.699905 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6e" transform="translate(403.399902 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(457.599899 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(508.19989 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(533.199875 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-50" transform="translate(583.799866 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-52" transform="translate(637.899857 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-43" transform="translate(696.599854 0)" />
+    </g>
+   </g>
+   <g id="tut_cycles_pd_prc-legend_1">
+    <g id="tut_cycles_pd_prc-line2d_12">
+     <path d="M 75.332238 28.142803  L 81.732238 28.142803  L 88.132238 28.142803  " fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+    </g>
+    <g id="tut_cycles_pd_prc-text_12">
+     <g transform="translate(91.732238 30.942803) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineOI-5a" d="M 3379 -13  C 3475 346 3616 723 3750 1056  L 3565 1088  C 3354 627 3104 250 2637 250  L 1203 250  C 1101 250 1056 275 1069 333  C 1075 365 1101 403 1139 461  L 4090 3782  C 4256 3968 4307 4083 4307 4141  C 4307 4173 4282 4192 4179 4192  C 4102 4192 3968 4147 3776 4128  L 1805 4128  C 1517 4128 1549 4192 1325 4211  C 1229 3866 1082 3405 979 3142  L 1158 3110  C 1376 3552 1549 3872 2010 3872  L 3424 3872  C 3469 3872 3488 3859 3475 3821  C 3469 3789 3443 3750 3405 3706  L 346 243  C 294 192 256 122 256 70  C 256 19 282 0 365 0  L 2605 0  C 2765 0 3379 -13 3379 -13  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-5a" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-31" transform="translate(57.799988 -12.96875) scale(0.7)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-28" transform="translate(92.54529 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-3c4" transform="translate(122.345277 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-29" transform="translate(163.345262 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-line2d_13">
+     <path d="M 115.652238 28.142803  L 122.052238 28.142803  L 128.452238 28.142803  " fill="none" stroke-dasharray="7.25,2.9" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.45" />
+    </g>
+    <g id="tut_cycles_pd_prc-text_13">
+     <g transform="translate(132.052238 30.942803) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineO-2032" d="M 992 4211  C 909 4211 838 4173 813 4102  L 480 3187  C 474 3168 467 3142 467 3123  C 467 3078 506 3040 557 3040  C 582 3040 614 3066 634 3091  L 1222 3872  C 1248 3904 1261 3955 1261 3987  C 1261 4115 1120 4211 992 4211  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineOI-3c0" d="M 3782 2746  L 1357 2746  C 1050 2746 704 2208 570 1824  L 678 1805  C 870 2170 1094 2310 1389 2310  L 1498 2310  C 1094 570 762 461 582 422  C 422 390 333 205 320 141  C 314 115 307 96 307 70  C 307 -45 397 -77 461 -77  C 1043 -77 1446 762 1805 2310  L 2541 2310  C 2355 1574 2208 960 2125 589  C 2093 454 2074 346 2074 256  C 2074 19 2195 -77 2490 -77  C 2765 -77 3110 250 3290 448  L 3206 550  C 2931 307 2682 262 2605 262  C 2515 262 2477 320 2477 435  C 2477 499 2490 582 2515 678  C 2714 1562 2842 2080 2912 2310  L 3328 2310  C 3546 2310 3680 2451 3834 2669  L 3782 2746  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-5a" transform="translate(0 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2032" transform="translate(64.450352 33.942188) scale(0.7)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-31" transform="translate(57.799988 -21.115625) scale(0.7)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-28" transform="translate(92.54529 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-3c4" transform="translate(122.345277 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-29" transform="translate(163.345262 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2f" transform="translate(193.14525 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-28" transform="translate(225.445238 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-32" transform="translate(255.245226 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-3c0" transform="translate(301.74521 0.8375)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-29" transform="translate(354.245195 0.8375)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="tut_cycles_pd_prc-axes_2">
+   <g id="tut_cycles_pd_prc-patch_5">
+    <path d="M 259.268851 186.210703  L 422.396765 186.210703  L 422.396765 40.670703  L 259.268851 40.670703  L 259.268851 186.210703  z " fill="none" />
+   </g>
+   <g id="tut_cycles_pd_prc-line2d_14">
+    <path d="M 259.268851 113.440703  L 422.396765 113.440703  " clip-path="url(#tut_cycles_pd_prc-p30cb38da36)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_cycles_pd_prc-matplotlib.axis_3">
+    <g id="tut_cycles_pd_prc-xtick_6">
+     <g id="tut_cycles_pd_prc-line2d_15">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="259.268851" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_14">
+      <g transform="translate(252.788851 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_7">
+     <g id="tut_cycles_pd_prc-line2d_16">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="300.050829" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_15">
+      <g transform="translate(293.570829 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_8">
+     <g id="tut_cycles_pd_prc-line2d_17">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="340.832808" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_16">
+      <g transform="translate(334.352808 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_9">
+     <g id="tut_cycles_pd_prc-line2d_18">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="381.614787" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_17">
+      <g transform="translate(375.134787 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-xtick_10">
+     <g id="tut_cycles_pd_prc-line2d_19">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m9e195bceae" x="422.396765" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_18">
+      <g transform="translate(415.916765 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-31" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-text_19">
+     <g transform="translate(303.707808 210.466953) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-7a" d="M 454 2810  C 435 2810 416 2784 416 2771  C 410 2483 378 2259 320 1946  C 371 1920 454 1907 531 1926  C 659 2394 858 2502 1050 2509  L 1869 2528  C 1434 1798 794 877 294 205  C 237 128 237 109 237 77  C 237 32 288 0 384 0  L 2381 -19  C 2458 198 2541 531 2586 851  C 2541 870 2470 890 2394 890  L 2304 704  C 2138 365 2010 224 1677 218  L 826 218  C 1299 819 1965 1824 2362 2477  C 2458 2637 2477 2688 2477 2714  C 2477 2739 2445 2758 2400 2758  C 2368 2758 2189 2746 2003 2746  L 832 2746  C 621 2746 544 2771 454 2810  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-4e" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6f" transform="translate(69.899994 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-72" transform="translate(120.299988 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6d" transform="translate(157.499985 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-61" transform="translate(236.499969 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6c" transform="translate(282.199966 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(308.59996 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-7a" transform="translate(335.699951 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(378.099945 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(422.799942 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(473.399933 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-70" transform="translate(498.399918 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-68" transform="translate(550.299911 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-61" transform="translate(604.099899 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-73" transform="translate(649.799896 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(688.799881 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(733.499878 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(758.499863 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-3c4" transform="translate(783.499847 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_cycles_pd_prc-matplotlib.axis_4">
+    <g id="tut_cycles_pd_prc-ytick_4">
+     <g id="tut_cycles_pd_prc-line2d_20">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m566f456418" x="259.268851" y="154.896917" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_20">
+      <g transform="translate(231.728851 157.688792) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-32" transform="translate(169.999939 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(216.499924 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-ytick_5">
+     <g id="tut_cycles_pd_prc-line2d_21">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m566f456418" x="259.268851" y="113.440703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_21">
+      <g transform="translate(236.128851 116.232578) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(114.999954 0)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(161.499939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-ytick_6">
+     <g id="tut_cycles_pd_prc-line2d_22">
+      <g>
+       <use xlink:href="#tut_cycles_pd_prc-m566f456418" x="259.268851" y="71.98449" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_cycles_pd_prc-text_22">
+      <g transform="translate(236.128851 74.776365) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-32" transform="translate(114.999954 0.90625)" />
+       <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-35" transform="translate(161.499939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-text_23">
+     <g transform="translate(225.622288 149.570781) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="tut_cycles_pd_prc-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-41" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6e" transform="translate(69.499985 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-74" transform="translate(123.699982 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(155.299973 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-70" transform="translate(182.399963 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(234.299957 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-72" transform="translate(278.999954 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(316.199951 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6f" transform="translate(343.299942 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(393.699936 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(444.299927 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-63" transform="translate(471.399918 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(514.199905 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6d" transform="translate(539.19989 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6f" transform="translate(618.199875 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(668.599869 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(719.19986 0)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-73" transform="translate(763.899857 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_cycles_pd_prc-line2d_23">
+    <path d="M 259.268851 47.286158  L 260.466539 47.356537  L 262.91256 47.936597  L 265.820636 49.381458  L 268.266657 51.219437  L 269.464345 52.321873  L 270.662034 53.554351  L 273.108055 56.464144  L 276.016131 60.578758  L 278.462152 64.554962  L 279.65984 66.662375  L 280.857529 68.86932  L 283.303549 73.665855  L 286.211626 79.823809  L 288.657646 85.332897  L 289.855335 88.124455  L 291.053023 90.969877  L 293.499044 96.922926  L 296.40712 104.186728  L 298.853141 110.389991  L 300.050829 113.440703  L 301.248518 116.491414  L 303.694539 122.694679  L 306.602615 129.95848  L 309.048635 135.911529  L 310.246324 138.756952  L 311.444013 141.548508  L 313.890033 147.057598  L 316.79811 153.215551  L 319.24413 158.012087  L 320.441819 160.219031  L 321.639507 162.326444  L 324.085528 166.30265  L 326.993604 170.417262  L 329.439625 173.327055  L 330.637313 174.559534  L 331.835002 175.661968  L 334.281022 177.499949  L 337.189099 178.944808  L 339.635119 179.52487  L 340.832808 179.595249  L 342.030497 179.524869  L 344.476517 178.944809  L 347.384594 177.499948  L 349.830614 175.661969  L 351.028303 174.559534  L 352.225991 173.327055  L 354.672012 170.417263  L 357.580088 166.302649  L 360.026109 162.326445  L 361.223797 160.219031  L 362.421486 158.012086  L 364.867506 153.215552  L 367.775583 147.057597  L 370.221603 141.548509  L 371.419292 138.756952  L 372.616981 135.911529  L 375.063001 129.95848  L 377.971077 122.694679  L 380.417098 116.491415  L 381.614787 113.440703  L 382.812475 110.389992  L 385.258496 104.186727  L 388.166572 96.922926  L 390.612593 90.969877  L 391.810281 88.124455  L 393.00797 85.332898  L 395.45399 79.823808  L 398.362067 73.665855  L 400.808087 68.86932  L 402.005776 66.662375  L 403.203464 64.554962  L 405.649485 60.578757  L 408.557561 56.464145  L 411.003582 53.554351  L 412.20127 52.321873  L 413.398959 51.219438  L 415.84498 49.381457  L 418.753056 47.936598  L 421.199077 47.356536  L 422.396765 47.286158  " clip-path="url(#tut_cycles_pd_prc-p30cb38da36)" fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+   </g>
+   <g id="tut_cycles_pd_prc-line2d_24">
+    <path d="M 259.268851 113.440703  L 260.466539 110.389992  L 262.91256 104.186727  L 265.820636 96.922926  L 268.266657 90.969877  L 269.464345 88.124455  L 270.662034 85.332898  L 273.108055 79.823808  L 276.016131 73.665855  L 278.462152 68.86932  L 279.65984 66.662375  L 280.857529 64.554962  L 283.303549 60.578757  L 286.211626 56.464145  L 288.657646 53.554351  L 289.855335 52.321873  L 291.053023 51.219438  L 293.499044 49.381457  L 296.40712 47.936598  L 298.853141 47.356536  L 300.050829 47.286158  L 301.248518 47.356537  L 303.694539 47.936597  L 306.602615 49.381458  L 309.048635 51.219437  L 310.246324 52.321873  L 311.444013 53.554351  L 313.890033 56.464144  L 316.79811 60.578758  L 319.24413 64.554962  L 320.441819 66.662375  L 321.639507 68.86932  L 324.085528 73.665855  L 326.993604 79.823809  L 329.439625 85.332897  L 330.637313 88.124455  L 331.835002 90.969877  L 334.281022 96.922926  L 337.189099 104.186728  L 339.635119 110.389991  L 340.832808 113.440703  L 342.030497 116.491414  L 344.476517 122.694679  L 347.384594 129.95848  L 349.830614 135.911529  L 351.028303 138.756952  L 352.225991 141.548508  L 354.672012 147.057598  L 357.580088 153.215551  L 360.026109 158.012087  L 361.223797 160.219031  L 362.421486 162.326444  L 364.867506 166.30265  L 367.775583 170.417262  L 370.221603 173.327055  L 371.419292 174.559534  L 372.616981 175.661968  L 375.063001 177.499949  L 377.971077 178.944808  L 380.417098 179.52487  L 381.614787 179.595249  L 382.812475 179.524869  L 385.258496 178.944809  L 388.166572 177.499948  L 390.612593 175.661969  L 391.810281 174.559534  L 393.00797 173.327055  L 395.45399 170.417263  L 398.362067 166.302649  L 400.808087 162.326445  L 402.005776 160.219031  L 403.203464 158.012086  L 405.649485 153.215552  L 408.557561 147.057597  L 411.003582 141.548509  L 412.20127 138.756952  L 413.398959 135.911529  L 415.84498 129.95848  L 418.753056 122.694679  L 421.199077 116.491415  L 422.396765 113.440703  " clip-path="url(#tut_cycles_pd_prc-p30cb38da36)" fill="none" stroke-dasharray="7.25,2.9" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.45" />
+   </g>
+   <g id="tut_cycles_pd_prc-patch_6">
+    <path d="M 259.268851 186.210703  L 259.268851 40.670703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_cycles_pd_prc-patch_7">
+    <path d="M 259.268851 186.210703  L 422.396765 186.210703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_cycles_pd_prc-text_24">
+    <g transform="translate(259.268851 11.670703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_cycles_pd_prc-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="tut_cycles_pd_prc-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+      <path id="tut_cycles_pd_prc-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-28" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-50" transform="translate(158.899933 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(212.999924 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-72" transform="translate(257.699921 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(294.899918 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6f" transform="translate(321.999908 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(372.399902 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-2d" transform="translate(422.999893 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(456.799881 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6f" transform="translate(507.399872 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-75" transform="translate(557.799866 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-62" transform="translate(610.899857 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6c" transform="translate(660.199844 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-65" transform="translate(686.599838 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-64" transform="translate(731.299835 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-20" transform="translate(781.899826 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-6f" transform="translate(806.899811 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-72" transform="translate(857.299805 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-62" transform="translate(894.499802 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-69" transform="translate(943.799789 0)" />
+     <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-74" transform="translate(970.89978 0)" />
+    </g>
+   </g>
+   <g id="tut_cycles_pd_prc-legend_2">
+    <g id="tut_cycles_pd_prc-line2d_25">
+     <path d="M 307.632808 28.142803  L 314.032808 28.142803  L 320.432808 28.142803  " fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+    </g>
+    <g id="tut_cycles_pd_prc-text_25">
+     <g transform="translate(324.032808 30.942803) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineOI-7a" d="M 2803 2842  C 2656 2675 2560 2637 2458 2637  C 2342 2637 2253 2662 1952 2726  C 1645 2778 1453 2810 1274 2810  C 1050 2810 762 2394 653 2016  C 698 1971 755 1965 826 1965  C 960 2259 1069 2323 1363 2323  C 1651 2323 1894 2266 2080 2266  C 2163 2266 2214 2266 2278 2272  L 742 582  C 614 435 371 134 346 45  C 365 0 397 -32 435 -38  C 486 -58 531 -70 582 -77  C 723 160 883 262 947 262  C 1056 262 1229 224 1434 96  C 1594 0 1805 -64 1984 -64  C 2259 -64 2470 96 2771 787  C 2733 826 2688 851 2611 851  C 2368 461 2182 429 2003 429  C 1677 429 1709 653 1120 653  C 1568 1146 2272 1869 2637 2317  C 2797 2509 2925 2643 2989 2746  L 2803 2842  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-7a" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-28" transform="translate(43.599991 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-3c4" transform="translate(73.399979 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-29" transform="translate(114.399963 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_cycles_pd_prc-line2d_26">
+     <path d="M 344.032808 28.142803  L 350.432808 28.142803  L 356.832808 28.142803  " fill="none" stroke-dasharray="7.25,2.9" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.45" />
+    </g>
+    <g id="tut_cycles_pd_prc-text_26">
+     <g transform="translate(360.432808 30.942803) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_cycles_pd_prc-LinLibertineOI-77" d="M 1696 -77  C 1741 -77 1856 13 1958 173  C 2195 544 2547 1158 2771 1645  L 2810 1651  C 2906 1242 3002 723 3066 294  C 3110 -13 3155 -77 3213 -77  C 3283 -77 3379 0 3507 160  C 3686 390 3891 678 3987 806  C 4122 1005 4352 1395 4531 1824  C 4627 2042 4704 2278 4704 2502  C 4704 2688 4614 2810 4371 2810  C 4179 2810 4070 2726 4070 2573  C 4070 2528 4083 2470 4109 2438  C 4205 2291 4243 2157 4243 2054  C 4243 1766 4077 1274 3834 947  C 3731 813 3629 691 3546 602  L 3494 614  C 3443 947 3354 1370 3270 1722  C 3213 1965 3162 2176 3117 2291  C 3008 2285 2906 2266 2803 2214  C 2534 1594 2118 832 1965 602  L 1952 614  L 1734 1978  C 1638 2566 1568 2810 1331 2810  C 1114 2810 742 2432 518 2086  C 538 2022 582 1984 659 1971  C 838 2144 986 2285 1107 2285  C 1165 2285 1203 2176 1254 1894  L 1523 333  C 1574 6 1638 -77 1696 -77  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-77" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-28" transform="translate(68.799988 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineOI-3c4" transform="translate(98.599976 0.203125)" />
+      <use xlink:href="#tut_cycles_pd_prc-LinLibertineO-29" transform="translate(139.59996 0.203125)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_cycles_pd_prc-p0a77e1292f">
+   <rect x="37.528281" y="40.670703" width="163.127914" height="145.54" />
+  </clipPath>
+  <clipPath id="tut_cycles_pd_prc-p30cb38da36">
+   <rect x="259.268851" y="40.670703" width="163.127914" height="145.54" />
+  </clipPath>
+ </defs>
+</svg>

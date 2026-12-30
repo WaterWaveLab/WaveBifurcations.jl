@@ -1,0 +1,6 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+precision,bautin_err,bt_k02_err,e_rel_err
+Float32,5.960464477539063e-8,2.866295574222022e-7,1.0e-77
+Float64,2.220446049250313e-16,1.066334393690002e-15,1.0e-77
+Double64,6.162975822039155e-33,9.682506250958721e-32,1.0e-77
+BigFloat,1.0e-77,2.101825027053637e-76,1.0e-77

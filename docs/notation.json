@@ -1,0 +1,28 @@
+{
+  "bifurcations": [
+    ["u", "State vector of the equilibrium, orbit, or discretized PDE", "1"],
+    ["α", "Vector of real control parameters", "1"],
+    ["A", "State Jacobian D_u f(u, α) evaluated at a critical point", "1"],
+    ["B", "Symmetric second directional derivative D²f(u, α)[v₁, v₂]", "1"],
+    ["C", "Symmetric third directional derivative D³f(u, α)[v₁, v₂, v₃]", "1"],
+    ["D", "Symmetric fourth directional derivative D⁴f(u, α)[v₁, v₂, v₃, v₄]", "1"],
+    ["E", "Symmetric fifth directional derivative D⁵f(u, α)[v₁, …, v₅]", "1"],
+    ["q", "Critical right eigenvector or generalized Jordan vector", "1"],
+    ["p", "Biorthogonal critical left (adjoint) eigenvector with ⟨p, q⟩ = 1", "1"],
+    ["ω", "Critical Hopf angular frequency (imaginary eigenvalue ±i ω)", "1"],
+    ["κ", "Squared Hopf frequency ω² used in real squared-operator continuation", "1"],
+    ["ℓ_1", "First Lyapunov coefficient at an Andronov–Hopf point", "1"],
+    ["ℓ_2", "Second Lyapunov coefficient at a Bautin (generalized Hopf) point", "1"],
+    ["a", "Quadratic normal-form coefficient at fold or Bogdanov–Takens points", "1"],
+    ["b", "Quadratic damping coefficient at Bogdanov–Takens points, or cubic flip coefficient at discrete period-doubling points", "1"],
+    ["c", "Cubic normal-form coefficient at cusp or period-doubling points", "1"],
+    ["g", "Reduced scalar Lyapunov–Schmidt bifurcation function g(x, λ)", "1"],
+    ["R", "Linear spatial-dynamics reversing involution satisfying R² = I", "1"],
+    ["q_2", "Cubic focusing coefficient of the reversible (i k₀)² Hamiltonian–Hopf normal form", "1"],
+    ["τ_c", "Critical Bond number of a capillary–gravity Wilton ripple resonance", "1"],
+    ["Z", "Continuous adjoint Phase Response Curve (PRC) along a limit cycle", "1"],
+    ["μ", "Floquet multiplier of a limit cycle or eigenvalue of a discrete map", "1"],
+    ["θ", "Rotation angle of a Neimark–Sacker multiplier pair exp(±i θ)", "1"],
+    ["Γ", "Symmetry group of an equivariant partial differential equation", "1"]
+  ]
+}

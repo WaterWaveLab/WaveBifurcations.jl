@@ -1,0 +1,590 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 432.178031 221.361953" role="img" aria-label="Left: two-parameter Bautin organizing diagram with Hopf line, fold-of-cycles parabola, and generalized Hopf point. Right: intertwined L0 and Lpi homoclinic snaking branches and asymmetric connecting rungs of the one-dimensional Swift–Hohenberg equation." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="hero_bifurcations-figure_1">
+  <g id="hero_bifurcations-patch_1">
+   <path d="M 0 221.361953  L 432.178031 221.361953  L 432.178031 0  L 0 0  L 0 221.361953  z " fill="none" />
+  </g>
+  <g id="hero_bifurcations-axes_1">
+   <g id="hero_bifurcations-patch_2">
+    <path d="M 41.288281 189.905703  L 210.025835 189.905703  L 210.025835 40.765703  L 41.288281 40.765703  L 41.288281 189.905703  z " fill="none" />
+   </g>
+   <g id="hero_bifurcations-matplotlib.axis_1">
+    <g id="hero_bifurcations-xtick_1">
+     <g id="hero_bifurcations-line2d_1">
+      <defs>
+       <path id="hero_bifurcations-m9e195bceae" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#hero_bifurcations-m9e195bceae" x="70.817353" y="189.905703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_1">
+      <g transform="translate(64.017353 201.989453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="hero_bifurcations-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="hero_bifurcations-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="hero_bifurcations-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="hero_bifurcations-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-xtick_2">
+     <g id="hero_bifurcations-line2d_2">
+      <g>
+       <use xlink:href="#hero_bifurcations-m9e195bceae" x="113.001742" y="189.905703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_2">
+      <g transform="translate(108.401742 201.989453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-xtick_3">
+     <g id="hero_bifurcations-line2d_3">
+      <g>
+       <use xlink:href="#hero_bifurcations-m9e195bceae" x="155.18613" y="189.905703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_3">
+      <g transform="translate(150.58613 201.989453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-xtick_4">
+     <g id="hero_bifurcations-line2d_4">
+      <g>
+       <use xlink:href="#hero_bifurcations-m9e195bceae" x="197.370518" y="189.905703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_4">
+      <g transform="translate(192.770518 201.989453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="hero_bifurcations-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#hero_bifurcations-LinLibertineO-31" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-text_5">
+     <g transform="translate(88.892058 214.161953) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineOI-3b1" d="M 2688 1210  L 3763 2778  C 3686 2778 3584 2746 3494 2746  C 3405 2746 3302 2778 3213 2778  L 2694 1869  L 2694 1875  L 2694 1933  C 2694 2496 2554 2829 2118 2829  C 1574 2829 768 2432 493 1254  C 448 1069 422 896 422 736  C 422 237 666 -77 1242 -77  C 1651 -77 1984 186 2426 819  L 2419 570  L 2419 518  C 2419 115 2528 -77 2746 -77  C 3002 -77 3187 90 3418 493  L 3270 550  C 3123 358 3046 314 2893 314  C 2765 314 2682 493 2682 819  L 2682 838  L 2688 1210  z M 2029 2611  C 2368 2611 2438 2214 2438 1664  C 2438 1626 2432 1587 2432 1542  L 2432 1408  L 2278 1146  C 1933 531 1594 141 1325 141  C 1030 141 915 384 915 755  C 915 1638 1421 2611 2029 2611  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-43" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-75" transform="translate(64.599991 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-62" transform="translate(117.699982 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-69" transform="translate(166.999969 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-63" transform="translate(194.09996 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(236.899948 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-70" transform="translate(261.899933 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(313.799927 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(359.499924 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(396.699921 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6d" transform="translate(442.399918 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(521.399902 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-74" transform="translate(566.099899 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(597.69989 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(642.399887 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(679.599884 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(704.599869 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-3b1" transform="translate(729.599854 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-32" transform="translate(781.79985 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_bifurcations-matplotlib.axis_2">
+    <g id="hero_bifurcations-ytick_1">
+     <g id="hero_bifurcations-line2d_5">
+      <defs>
+       <path id="hero_bifurcations-m566f456418" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#hero_bifurcations-m566f456418" x="41.288281" y="172.008903" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_6">
+      <g transform="translate(17.428281 174.800778) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="hero_bifurcations-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2212" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-33" transform="translate(123.499954 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(169.999939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-ytick_2">
+     <g id="hero_bifurcations-line2d_6">
+      <g>
+       <use xlink:href="#hero_bifurcations-m566f456418" x="41.288281" y="127.266903" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_7">
+      <g transform="translate(17.428281 130.058778) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-31" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-35" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-ytick_3">
+     <g id="hero_bifurcations-line2d_7">
+      <g>
+       <use xlink:href="#hero_bifurcations-m566f456418" x="41.288281" y="82.524903" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_8">
+      <g transform="translate(21.828281 85.316778) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-text_9">
+     <g transform="translate(11.268281 153.225703) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-4c" transform="translate(0 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-69" transform="translate(52.799988 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(79.899979 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(134.099976 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(178.799973 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(224.499969 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(261.699966 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-70" transform="translate(286.699951 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(338.599945 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(384.299942 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(421.499939 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6d" transform="translate(467.199936 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(546.199921 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-74" transform="translate(590.899918 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(622.499908 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(667.199905 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(704.399902 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(729.399887 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-3b1" transform="translate(754.399872 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-31" transform="translate(806.599869 -12.875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_bifurcations-line2d_8">
+    <path d="M 45.50672 82.524903  L 52.256222 82.524903  L 60.6931 82.524903  L 69.129978 82.524903  L 77.566855 82.524903  L 86.003733 82.524903  L 94.440611 82.524903  L 102.877488 82.524903  L 111.314366 82.524903  L 119.751244 82.524903  L 128.188121 82.524903  L 136.624999 82.524903  L 145.061877 82.524903  L 153.498754 82.524903  L 161.935632 82.524903  L 170.37251 82.524903  L 178.809387 82.524903  L 187.246265 82.524903  L 195.683143 82.524903  L 204.120021 82.524903  L 212.556898 82.524903  L 220.993776 82.524903  L 229.430654 82.524903  L 237.867531 82.524903  L 246.304409 82.524903  L 254.741287 82.524903  " clip-path="url(#hero_bifurcations-pa8c03bc4ca)" fill="none" stroke="#17365d" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-line2d_9">
+    <path d="M 129.875497 85.507703  L 130.618877 85.776309  L 131.60842 86.151826  L 132.862109 86.657045  L 134.155106 87.2126  L 135.487214 87.821594  L 136.858227 88.487199  L 138.267934 89.212656  L 139.716118 90.001272  L 141.202552 90.856415  L 142.727003 91.781514  L 144.289231 92.780054  L 145.888987 93.855574  L 147.526015 95.011662  L 149.20005 96.251952  L 150.910819 97.580122  L 152.658038 98.999885  L 154.441417 100.514993  L 156.260654 102.129226  L 158.115439 103.84639  L 160.005449 105.670312  L 161.930353 107.604839  L 163.889808 109.653825  L 165.883461 111.821135  L 167.910944 114.110633  L 169.971882 116.52618  L 172.065884 119.071626  L 174.192547 121.750809  L 176.351457 124.567543  L 178.542184 127.525614  L 180.764287 130.628778  L 183.01731 133.880747  L 185.300782 137.285189  L 187.614221 140.845717  L 189.957127 144.565886  L 192.328989 148.449184  L 194.729278 152.499025  L 197.157454 156.718742  L 199.612961 161.111583  L 202.095227 165.680702  L 204.603669 170.429151  L 207.137687 175.359876  L 209.696668 180.475709  L 212.279987 185.779364  L 214.887004 191.273428  L 217.517067 196.960356  L 220.169512 202.842467  L 222.843664 208.921939  L 225.538836 215.2008  " clip-path="url(#hero_bifurcations-pa8c03bc4ca)" fill="none" stroke-dasharray="7.75,3.1" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.55" />
+   </g>
+   <g id="hero_bifurcations-patch_3">
+    <path d="M 41.288281 189.905703  L 41.288281 40.765703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-patch_4">
+    <path d="M 41.288281 189.905703  L 210.025835 189.905703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-text_10">
+    <g transform="translate(41.288281 11.765703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="hero_bifurcations-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#hero_bifurcations-LinLibertineO-28" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-42" transform="translate(155.299942 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(214.09993 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-75" transform="translate(259.799927 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-74" transform="translate(312.899918 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-69" transform="translate(344.499908 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(371.599899 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(425.799896 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-64" transform="translate(450.799881 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-69" transform="translate(501.399872 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(528.499863 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-67" transform="translate(574.19986 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(624.199844 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(661.399841 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-6d" transform="translate(707.099838 0)" />
+    </g>
+   </g>
+   <g id="hero_bifurcations-line2d_10">
+    <defs>
+     <path id="hero_bifurcations-m9ff6c48a1f" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " stroke-width="1.25" />
+    </defs>
+    <g clip-path="url(#hero_bifurcations-pa8c03bc4ca)">
+     <use xlink:href="#hero_bifurcations-m9ff6c48a1f" x="113.001742" y="82.524903" fill="#ffffff" stroke="#b66a19" stroke-width="1.25" />
+    </g>
+   </g>
+   <g id="hero_bifurcations-legend_1">
+    <g id="hero_bifurcations-line2d_11">
+     <path d="M 44.177058 28.154303  L 48.777058 28.154303  L 53.377058 28.154303  " fill="none" stroke="#17365d" stroke-width="1.55" stroke-linecap="square" />
+    </g>
+    <g id="hero_bifurcations-text_11">
+     <g transform="translate(56.977058 30.954303) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineO-48" d="M 3955 781  L 3955 3347  C 3955 3878 4064 3910 4512 3930  C 4550 3968 4550 4102 4512 4141  C 4250 4134 3923 4128 3680 4128  C 3437 4128 3136 4134 2854 4141  C 2816 4102 2816 3968 2854 3930  C 3302 3910 3411 3878 3411 3347  L 3411 2323  L 1222 2323  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1536 4134 1274 4128 947 4128  C 627 4128 365 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 403 -6 710 0 954 0  C 1184 0 1498 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  L 1222 2054  L 3411 2054  L 3411 781  C 3411 250 3302 218 2854 198  C 2816 160 2816 26 2854 -13  C 3142 -6 3443 0 3686 0  C 3923 0 4230 -6 4512 -13  C 4550 26 4550 160 4512 198  C 4064 218 3955 250 3955 781  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineOI-48" d="M 3859 3642  L 3597 2323  L 1594 2323  L 1856 3642  C 1894 3821 1990 3910 2253 3936  L 2451 3955  C 2477 3981 2490 4083 2464 4141  C 2176 4134 1946 4128 1696 4128  C 1453 4128 1165 4134 883 4141  C 864 4115 845 3987 864 3955  L 1082 3936  C 1325 3910 1395 3827 1363 3642  L 742 486  C 704 301 602 211 346 192  L 147 173  C 122 147 109 45 134 -13  C 422 -6 653 0 902 0  C 1146 0 1434 -6 1715 -13  C 1734 13 1754 141 1734 173  L 1517 192  C 1267 211 1197 288 1235 486  L 1542 2054  L 3546 2054  L 3238 486  C 3200 301 3098 211 2842 192  L 2643 173  C 2618 147 2605 45 2630 -13  C 2918 -6 3149 0 3398 0  C 3642 0 3930 -6 4211 -13  C 4230 13 4250 141 4230 173  L 4013 192  C 3763 211 3693 288 3731 486  L 4352 3642  C 4390 3821 4486 3910 4749 3936  L 4947 3955  C 4973 3981 4986 4083 4960 4141  C 4672 4134 4442 4128 4192 4128  C 3949 4128 3661 4134 3379 4141  C 3360 4115 3341 3987 3360 3955  L 3578 3936  C 3821 3910 3891 3827 3859 3642  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-48" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6f" transform="translate(72.999985 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-70" transform="translate(123.399979 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-66" transform="translate(175.299973 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(206.299957 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(231.299942 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-48" transform="translate(256.299927 0.203125)" />
+     </g>
+    </g>
+    <g id="hero_bifurcations-line2d_12">
+     <path d="M 88.337058 28.154303  L 92.937058 28.154303  L 97.537058 28.154303  " fill="none" stroke-dasharray="7.75,3.1" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.55" />
+    </g>
+    <g id="hero_bifurcations-text_12">
+     <g transform="translate(101.137058 30.954303) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-43" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-79" transform="translate(64.599991 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-63" transform="translate(116.099976 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6c" transform="translate(158.899963 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(185.299957 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(229.999954 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-66" transform="translate(254.999939 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6f" transform="translate(285.999924 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6c" transform="translate(336.399918 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-64" transform="translate(362.799911 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(413.399902 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(438.399887 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-4c" transform="translate(463.399872 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-50" transform="translate(516.19986 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-43" transform="translate(570.29985 0.203125)" />
+     </g>
+    </g>
+    <g id="hero_bifurcations-line2d_13">
+     <g>
+      <use xlink:href="#hero_bifurcations-m9ff6c48a1f" x="161.977058" y="28.154303" fill="#ffffff" stroke="#b66a19" stroke-width="1.25" />
+     </g>
+    </g>
+    <g id="hero_bifurcations-text_13">
+     <g transform="translate(170.177058 30.954303) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineO-47" d="M 2413 4211  C 1344 4211 237 3373 237 1965  C 237 813 1030 -64 2253 -64  C 3008 -64 3603 96 4038 467  C 3968 525 3936 576 3936 646  L 3936 1389  C 3936 1613 4045 1677 4230 1696  C 4269 1734 4269 1888 4230 1926  C 4077 1920 3917 1914 3661 1914  C 3443 1914 3149 1920 2867 1926  C 2829 1888 2829 1734 2867 1696  C 3213 1664 3392 1645 3392 1389  L 3392 410  C 3174 205 2746 166 2400 166  C 1389 166 851 1248 851 2093  C 851 3213 1574 3981 2323 3981  C 3251 3981 3514 3450 3680 2899  C 3750 2893 3814 2906 3891 2938  C 3872 3206 3846 3462 3744 3923  C 3360 3987 3123 4211 2413 4211  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-42" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(58.799988 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-75" transform="translate(104.499985 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-74" transform="translate(157.599976 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-69" transform="translate(189.199966 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(216.299957 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(270.499954 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(295.499939 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-47" transform="translate(320.499924 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-48" transform="translate(388.999908 0.203125)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="hero_bifurcations-axes_2">
+   <g id="hero_bifurcations-patch_5">
+    <path d="M 258.400477 189.905703  L 427.138031 189.905703  L 427.138031 40.765703  L 258.400477 40.765703  L 258.400477 189.905703  z " fill="none" />
+   </g>
+   <g id="hero_bifurcations-matplotlib.axis_3">
+    <g id="hero_bifurcations-xtick_5">
+     <g id="hero_bifurcations-line2d_14">
+      <g>
+       <use xlink:href="#hero_bifurcations-m9e195bceae" x="299.749493" y="189.905703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_14">
+      <g transform="translate(291.069493 201.989453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="hero_bifurcations-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-36" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-xtick_6">
+     <g id="hero_bifurcations-line2d_15">
+      <g>
+       <use xlink:href="#hero_bifurcations-m9e195bceae" x="344.643986" y="189.905703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_15">
+      <g transform="translate(335.963986 201.989453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="hero_bifurcations-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-34" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-35" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-xtick_7">
+     <g id="hero_bifurcations-line2d_16">
+      <g>
+       <use xlink:href="#hero_bifurcations-m9e195bceae" x="389.53848" y="189.905703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_16">
+      <g transform="translate(380.85848 201.989453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2212" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-33" transform="translate(123.499954 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(169.999939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-text_17">
+     <g transform="translate(304.789254 214.161953) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineOI-72" d="M 1414 1824  L 1466 2048  C 1523 2298 1574 2515 1574 2624  C 1574 2726 1523 2790 1440 2790  C 1235 2790 973 2746 672 2707  C 627 2656 640 2586 678 2528  L 934 2509  C 1011 2502 1050 2445 1050 2381  C 1050 2317 1050 2234 1005 2054  L 646 461  C 621 320 570 211 570 109  C 570 0 627 -64 813 -64  C 1037 -64 1043 211 1101 461  L 1293 1210  C 1600 1766 1958 2362 2106 2362  C 2170 2362 2202 2330 2240 2285  C 2285 2234 2368 2150 2458 2150  C 2630 2150 2746 2336 2746 2509  C 2746 2643 2650 2810 2413 2810  C 2093 2810 1722 2413 1440 1818  L 1414 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-43" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6f" transform="translate(64.599991 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(114.999985 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-74" transform="translate(169.199982 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(200.799973 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6f" transform="translate(237.999969 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6c" transform="translate(288.399963 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(314.799957 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-70" transform="translate(339.799942 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(391.699936 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(437.399933 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(474.59993 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6d" transform="translate(520.299927 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(599.299911 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-74" transform="translate(643.999908 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(675.599899 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(720.299896 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(757.499893 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(782.499878 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-72" transform="translate(807.499863 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_bifurcations-matplotlib.axis_4">
+    <g id="hero_bifurcations-ytick_4">
+     <g id="hero_bifurcations-line2d_17">
+      <g>
+       <use xlink:href="#hero_bifurcations-m566f456418" x="258.400477" y="169.875592" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_18">
+      <g transform="translate(242.700477 172.667467) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-ytick_5">
+     <g id="hero_bifurcations-line2d_18">
+      <g>
+       <use xlink:href="#hero_bifurcations-m566f456418" x="258.400477" y="116.943832" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_19">
+      <g transform="translate(242.700477 119.735707) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-33" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-ytick_6">
+     <g id="hero_bifurcations-line2d_19">
+      <g>
+       <use xlink:href="#hero_bifurcations-m566f456418" x="258.400477" y="64.012072" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_bifurcations-text_20">
+      <g transform="translate(242.700477 66.803947) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_bifurcations-LinLibertineO-34" transform="translate(0 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#hero_bifurcations-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_bifurcations-text_21">
+     <g transform="translate(236.593915 134.685703) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineO-2016" d="M 1286 -1306  L 1286 5491  L 1037 5491  L 1037 -1306  L 1286 -1306  z M 634 -1306  L 634 5491  L 384 5491  L 384 -1306  L 634 -1306  z " transform="scale(0.015625)" />
+       <path id="hero_bifurcations-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-4e" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6f" transform="translate(69.899994 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(120.299988 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6d" transform="translate(157.499985 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(236.499969 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(261.499954 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-2016" transform="translate(286.499939 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-75" transform="translate(314.299927 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-2016" transform="translate(366.399918 0.203125)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-32" transform="translate(394.968265 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_bifurcations-line2d_20">
+    <path d="M 419.468142 183.126612  L 412.619417 181.925345  L 405.722447 180.787105  L 398.785288 179.687797  L 389.715296 178.27589  L 377.856735 176.390675  L 363.775439 173.949442  L 349.745604 171.069619  L 336.008241 167.329451  L 323.381586 161.819292  L 312.757132 155.572558  L 301.605833 150.670857  L 289.921475 146.26541  L 278.579308 141.397791  L 270.059295 134.390942  L 270.591629 129.786645  L 274.558547 125.960625  L 279.657977 122.842783  L 284.948488 120.053145  L 289.66184 117.340373  L 291.978775 114.600743  L 290.05067 112.505985  L 286.117896 111.040529  L 281.527249 109.776644  L 276.775057 108.494931  L 270.913838 106.498011  L 266.626857 103.54079  L 267.579242 98.949942  L 273.21527 94.91202  L 279.98335 91.524885  L 286.692161 88.404149  L 291.508398 85.290539  L 289.444365 83.0699  L 284.235843 82.045978  L 278.394074 81.222487  L 272.630173 80.23156  L 266.697347 77.860085  L 266.176677 75.687065  L 268.306911 73.152289  L 271.797731 70.823662  L 275.802899 68.705582  L 279.988251 66.731777  L 284.155049 64.846677  L 288.056516 63.00383  L 291.064056 61.189174  L 291.463819 59.694037  " clip-path="url(#hero_bifurcations-p249f854c23)" fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-line2d_21">
+    <path d="M 419.468142 182.860592  L 412.570592 181.493225  L 403.519248 179.757984  L 391.651243 177.540958  L 377.513002 174.927908  L 363.322963 172.277717  L 349.123808 169.537032  L 334.960636 166.637364  L 320.898116 163.472517  L 307.064923 159.842005  L 293.846648 155.240477  L 284.171283 146.964947  L 291.821916 137.387871  L 294.167153 134.044045  L 292.63909 131.231302  L 288.789674 129.166258  L 284.123246 127.389382  L 279.204006 125.641636  L 272.97968 123.101435  L 267.919037 119.750813  L 267.075317 114.826677  L 272.05994 110.174316  L 278.808978 106.480012  L 285.716087 103.173492  L 291.130654 99.883109  L 290.078805 97.080296  L 284.961103 95.641707  L 279.002802 94.467444  L 273.06041 93.136603  L 266.861212 90.338624  L 269.282628 84.352185  L 277.441991 79.779576  L 286.053524 75.821061  L 291.728629 71.854105  L 286.570223 70.047809  L 279.325248 69.304363  L 272.064727 68.400819  L 266.070366 65.531583  L 274.037665 58.577015  L 283.541257 54.101689  L 291.491222 49.785575  L 290.582824 48.404806  L 287.34445 47.951532  L 283.502784 47.775151  L 279.468638 47.676336  L 275.427542 47.544794  " clip-path="url(#hero_bifurcations-p249f854c23)" fill="none" stroke-dasharray="7.25,2.9" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.45" />
+   </g>
+   <g id="hero_bifurcations-line2d_22">
+    <path d="M 316.126995 157.547811  L 313.573934 157.591541  L 309.638245 157.659227  L 305.520825 157.730331  L 302.098437 157.789607  L 300.602949 157.815549  L 302.022231 157.790929  L 305.4203 157.73207  L 309.532663 157.661047  L 313.477733 157.593191  L 316.08225 157.548576  L 315.547395 157.557725  L 312.340326 157.612723  " clip-path="url(#hero_bifurcations-p249f854c23)" fill="none" stroke="#007f86" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-line2d_23">
+    <path d="M 270.579464 134.716059  L 273.546405 134.521366  L 277.988864 134.233479  L 282.928555 133.918174  L 287.838069 133.609475  L 292.086721 133.345861  L 294.143439 133.21937  L 292.085259 133.345951  L 287.816929 133.610794  L 282.903093 133.919787  L 277.96575 134.234966  L 273.534591 134.522137  L 270.586484 134.715596  " clip-path="url(#hero_bifurcations-p249f854c23)" fill="none" stroke="#007f86" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-line2d_24">
+    <path d="M 291.433573 114.589162  L 287.942098 114.917414  L 283.217666 115.368024  L 278.172599 115.857954  L 273.257408 116.34463  L 269.010278 116.773178  L 266.630656 117.01675  L 267.870108 116.889563  L 271.682419 116.502652  L 276.451042 116.027325  L 281.498269 115.533949  L 286.391362 115.064484  L 290.464008 114.679924  " clip-path="url(#hero_bifurcations-p249f854c23)" fill="none" stroke="#007f86" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-patch_6">
+    <path d="M 258.400477 189.905703  L 258.400477 40.765703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-patch_7">
+    <path d="M 258.400477 189.905703  L 427.138031 189.905703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_bifurcations-text_22">
+    <g transform="translate(258.400477 11.765703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="hero_bifurcations-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-2013" d="M 422 1523  L 3008 1523  C 3091 1523 3174 1651 3174 1728  C 3174 1786 3155 1837 3085 1837  L 499 1837  C 422 1837 333 1709 333 1632  C 333 1581 352 1523 422 1523  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      <path id="hero_bifurcations-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#hero_bifurcations-LinLibertineO-28" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-53" transform="translate(158.899933 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-77" transform="translate(207.399918 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-69" transform="translate(282.099899 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-66" transform="translate(309.19989 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-74" transform="translate(340.199875 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-2013" transform="translate(371.799866 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-48" transform="translate(426.599854 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-6f" transform="translate(499.599838 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-68" transform="translate(549.999832 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(603.79982 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(648.499817 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-62" transform="translate(702.699814 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-65" transform="translate(751.999802 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-72" transform="translate(796.699799 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-67" transform="translate(833.899796 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-20" transform="translate(883.89978 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-73" transform="translate(908.899765 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(947.89975 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-61" transform="translate(1002.099747 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-6b" transform="translate(1047.799744 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-69" transform="translate(1098.999741 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(1126.099731 0)" />
+     <use xlink:href="#hero_bifurcations-LinLibertineO-67" transform="translate(1180.299728 0)" />
+    </g>
+   </g>
+   <g id="hero_bifurcations-legend_2">
+    <g id="hero_bifurcations-line2d_25">
+     <path d="M 299.849254 28.170553  L 304.449254 28.170553  L 309.049254 28.170553  " fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+    </g>
+    <g id="hero_bifurcations-text_23">
+     <g transform="translate(312.649254 30.970553) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineOI-4c" d="M 749 486  C 710 307 608 211 352 192  L 154 173  C 128 147 115 45 141 -13  C 429 -6 659 0 909 0  L 2208 0  C 2374 0 2938 -13 2938 -13  C 3034 346 3174 710 3309 1043  C 3270 1075 3187 1101 3130 1088  C 2950 691 2656 250 2189 250  L 1485 250  C 1331 250 1242 333 1242 480  C 1242 506 1248 538 1254 570  L 1856 3642  C 1888 3821 1990 3910 2253 3936  L 2451 3955  C 2477 3981 2490 4083 2464 4141  C 2176 4134 1946 4128 1696 4128  C 1453 4128 1165 4134 883 4141  C 864 4115 845 3987 864 3955  L 1082 3936  C 1325 3910 1395 3827 1363 3642  L 749 486  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-4c" transform="translate(0 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-30" transform="translate(51.899994 -12.875) scale(0.7)" />
+     </g>
+    </g>
+    <g id="hero_bifurcations-line2d_26">
+     <path d="M 326.009254 28.170553  L 330.609254 28.170553  L 335.209254 28.170553  " fill="none" stroke-dasharray="7.25,2.9" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.45" />
+    </g>
+    <g id="hero_bifurcations-text_24">
+     <g transform="translate(338.809254 30.970553) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineOI-3c0" d="M 3782 2746  L 1357 2746  C 1050 2746 704 2208 570 1824  L 678 1805  C 870 2170 1094 2310 1389 2310  L 1498 2310  C 1094 570 762 461 582 422  C 422 390 333 205 320 141  C 314 115 307 96 307 70  C 307 -45 397 -77 461 -77  C 1043 -77 1446 762 1805 2310  L 2541 2310  C 2355 1574 2208 960 2125 589  C 2093 454 2074 346 2074 256  C 2074 19 2195 -77 2490 -77  C 2765 -77 3110 250 3290 448  L 3206 550  C 2931 307 2682 262 2605 262  C 2515 262 2477 320 2477 435  C 2477 499 2490 582 2515 678  C 2714 1562 2842 2080 2912 2310  L 3328 2310  C 3546 2310 3680 2451 3834 2669  L 3782 2746  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-4c" transform="translate(0 0.296875)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineOI-3c0" transform="translate(51.899994 -12.875) scale(0.7)" />
+     </g>
+    </g>
+    <g id="hero_bifurcations-line2d_27">
+     <path d="M 352.489254 28.170553  L 357.089254 28.170553  L 361.689254 28.170553  " fill="none" stroke="#007f86" stroke-width="1.15" stroke-linecap="square" />
+    </g>
+    <g id="hero_bifurcations-text_25">
+     <g transform="translate(365.289254 30.970553) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_bifurcations-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_bifurcations-LinLibertineO-52" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-75" transform="translate(58.699997 0)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-6e" transform="translate(111.799988 0)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-67" transform="translate(165.999985 0)" />
+      <use xlink:href="#hero_bifurcations-LinLibertineO-73" transform="translate(215.999969 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="hero_bifurcations-pa8c03bc4ca">
+   <rect x="41.288281" y="40.765703" width="168.737554" height="149.14" />
+  </clipPath>
+  <clipPath id="hero_bifurcations-p249f854c23">
+   <rect x="258.400477" y="40.765703" width="168.737554" height="149.14" />
+  </clipPath>
+ </defs>
+</svg>

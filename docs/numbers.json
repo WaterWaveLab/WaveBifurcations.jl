@@ -1,0 +1,12 @@
+{
+  "bautinL2BigFloatErr": {"value": "1.000e-77", "digits": 0},
+  "bautinL2Double64Err": {"value": "6.163e-33", "digits": 0},
+  "bautinL2FdBestErr": {"value": "1.844e-06", "digits": 0},
+  "bautinL2Float64Err": {"value": "2.220e-16", "digits": 0},
+  "btHomoclinicResidual": {"value": "5.813e-16", "digits": 0},
+  "kawaharaQ2Err": {"value": "0.000e+00", "digits": 0},
+  "prcMaxIdentityErr": {"value": "1.660e-12", "digits": 0},
+  "snakingL0Folds": {"value": 6, "digits": 0},
+  "snakingLpiFolds": {"value": 8, "digits": 0},
+  "wiltonDeepBond2": {"value": 0.5, "digits": 1}
+}

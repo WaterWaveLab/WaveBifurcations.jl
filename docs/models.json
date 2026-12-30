@@ -1,0 +1,475 @@
+[
+  {
+    "key": "minimally-augmented-equilibrium",
+    "name": "Minimally augmented bordered defining systems for equilibrium folds, Hopf points and branch points",
+    "equation": "\\begin{aligned} f(u, \\alpha) &= 0, \\quad f_u(u, \\alpha) q + g w = 0, \\quad v^T q = 1, \\quad g = 0 \\\\ (f_u(u, \\alpha)^2 + \\kappa I) Q + W G &= 0, \\quad V^T Q = I_2, \\quad G d = 0 \\\\ \\psi_H(u, \\alpha) &= \\mathrm{det}(2 f_u(u, \\alpha) \\star I) \\end{aligned}",
+    "symbols": [
+      [
+        "u",
+        "Equilibrium state vector in ``\\mathbb{R}^n``",
+        "1"
+      ],
+      [
+        "α",
+        "Control parameter vector in ``\\mathbb{R}^m`` (``m \\geqslant 2`` for two-parameter continuation)",
+        "1"
+      ],
+      [
+        "f_u",
+        "State Jacobian ``D_u f(u, \\alpha)``",
+        "1"
+      ],
+      [
+        "v",
+        "Left bordering vector or two-column border ``V`` selected for nonsingularity",
+        "1"
+      ],
+      [
+        "w",
+        "Right bordering vector or two-column border ``W`` selected for nonsingularity",
+        "1"
+      ],
+      [
+        "g",
+        "Minimally augmented scalar fold defining function with exact adjoint derivative ``g_z = -p^T (f_u)_z q``",
+        "1"
+      ],
+      [
+        "κ",
+        "Squared Hopf frequency ``\\omega^2`` remaining smooth across ``\\kappa = 0`` at Bogdanov–Takens points",
+        "1"
+      ],
+      [
+        "ψ_H",
+        "Bialternate Hopf test function vanishing at both Hopf pairs ``\\pm i\\omega`` and neutral saddles ``\\pm\\sigma``",
+        "1"
+      ]
+    ],
+    "describes": "Minimally augmented bordered defining systems append only one scalar equation for a fold (`LP`) or two equations for a Hopf curve (`H`) instead of doubling the state dimension. Exact adjoint derivatives ``g_z = -p^T (f_u)_z q`` come straight from one transposed bordered solve and exact directional Taylor jets, while bialternate matrix products ``2 f_u \\star I`` (written `2 f_u ⊙ I` in the manual) or shift-invert Krylov–Schur monitors detect Hopf crossings and separate genuine imaginary pairs from neutral saddles.",
+    "assumes": "The equilibrium manifold is smooth of class ``C^3``, the bordering vectors keep the augmented matrix well conditioned (adapted automatically along the curve), and the critical fold or Hopf eigenvalue is algebraically simple away from codimension-two organizing centers.",
+    "suits": "Use minimally augmented defining systems to locate and continue equilibrium folds (`LP`), Andronov–Hopf points (`H`), and branch points (`BP`) in two parameters until codimension-two organizing centers (`CP`, `BT`, `GH`, `ZH`, `HH`) appear. The squared-operator formulation passes smoothly through ``\\kappa = \\omega^2 = 0`` where complex eigenvector systems lose rank.",
+    "conserves": "Along every converged fold point ``f(u, \\alpha) = 0`` and ``f_u q = 0`` hold to working precision; along every converged Hopf curve ``(f_u^2 + \\kappa I) Q = 0`` and ``\\psi_H = 0`` hold while distinguishing ``\\kappa > 0`` (Hopf) from ``\\kappa < 0`` (neutral saddle).",
+    "solutions": "On the canonical Bautin oscillator ``\\dot{x} = \\alpha_1 x - y + \\alpha_2 x r^2 - x r^4``, ``\\dot{y} = x + \\alpha_1 y + \\alpha_2 y r^2 - y r^4``, the Hopf curve lies exactly on ``\\alpha_1 = 0`` with ``\\omega = 1`` and crosses the generalized Hopf point at ``\\alpha_2 = 0``.",
+    "source": "For minimally augmented fold, Hopf and branch-point systems, adjoint derivatives and bialternate products see [Govaerts2000](@cite), Chapters 3–6, pp. 49–158, [Govaerts1997](@cite), [GRIEWANK1983](@cite), and [Kuznetsov2023a](@cite), Section 10.2. For large-scale Krylov–Schur spectral monitoring see [Stewart2002a](@cite).",
+    "use": "Wrap the vector field in [`BifurcationSystem`](@ref), detect codimension-one points along a branch with [`detect_equilibrium_bifurcations`](@ref), locate them with [`locate_equilibrium_fold`](@ref), [`locate_hopf`](@ref) or [`locate_codim2`](@ref), and trace two-parameter curves via [`continue_fold`](@ref), [`continue_hopf`](@ref) and [`continue_branch_point`](@ref).",
+    "covers": [
+      "minimally-augmented-equilibrium"
+    ]
+  },
+  {
+    "key": "lyapunov-schmidt-singularities",
+    "name": "Numerical Lyapunov–Schmidt reduction and contact-equivalence singularity classification",
+    "equation": "\\begin{aligned} g(x, \\lambda) &= \\langle p, f(u_0 + x q + w(x, \\lambda), \\lambda_0 + \\lambda) \\rangle = 0 \\\\ Q_R f(u_0 + x q + w(x, \\lambda), \\lambda_0 + \\lambda) &= 0, \\quad \\langle p, w(x, \\lambda) \\rangle = 0 \\\\ g_{xx} &= \\langle p, B(q, q) \\rangle, \\quad g_{xxx} = \\langle p, C(q, q, q) + 3 B(q, w_{xx}) \\rangle \\end{aligned}",
+    "symbols": [
+      [
+        "g",
+        "Reduced scalar bifurcation function ``g(x, \\lambda)`` near a simple zero eigenvalue",
+        "1"
+      ],
+      [
+        "q",
+        "Unit right null vector of ``A = f_u(u_0, \\lambda_0)``",
+        "1"
+      ],
+      [
+        "p",
+        "Biorthogonal left null vector of ``A^T`` satisfying ``\\langle p, q \\rangle = 1``",
+        "1"
+      ],
+      [
+        "w",
+        "Implicit complementary-subspace map ``w(x, \\lambda)`` solved recursively by bordered linear systems",
+        "1"
+      ],
+      [
+        "g_3",
+        "Third directional derivative (`g_vvv`) of ``g`` along the Hessian kernel vector distinguishing asymmetric cusp ``x^2 + \\lambda^3`` from ``x^2 + \\lambda^4``",
+        "1"
+      ]
+    ],
+    "describes": "At a simple zero eigenvalue of an arbitrary-dimensional equilibrium problem, Lyapunov–Schmidt reduction eliminates all non-critical directions recursively via bordered solves without inverting the singular Jacobian, yielding exact partial derivatives ``g_x, g_{\\lambda}, g_{xx}, g_{x\\lambda}, g_{\\lambda\\lambda}, g_{xxx}, g_{xx\\lambda}, g_{xxxx}`` and ``g_{vvv}`` through fourth order. Contact-equivalence recognition tables then classify the singularity germ and its universal unfolding codimension automatically.",
+    "assumes": "The Jacobian ``f_u(u_0, \\lambda_0)`` has an algebraically simple zero eigenvalue (so ``p^T q = 1``) and the map ``f`` is smooth of class ``C^4`` in state and parameter.",
+    "suits": "Use numerical Lyapunov–Schmidt reduction to distinguish folds, transcritical crossings, isola centers, supercritical and subcritical pitchforks, hysteresis points, asymmetric cusps, winged cusps and quartic folds directly from any `BifurcationSystem` in arbitrary floating-point precision.",
+    "conserves": "Every recursive correction ``w_{xx}, w_{x\\lambda}, w_{\\lambda\\lambda}, w_{xxx}`` satisfies ``\\langle p, w_{\\cdot} \\rangle = 0`` identically to working precision, and the reduced Taylor expansion reproduces the local branching diagram up to contact equivalence.",
+    "solutions": "Standard recognition germs test every branch directly: ``x^2 - \\lambda`` (fold, codimension ``0``), ``x^2 - \\lambda^2`` (transcritical, codimension ``1``), ``x^2 + \\lambda^2`` (isola center, codimension ``1``), ``x^3 - \\lambda x`` (pitchfork, codimension ``2``), ``x^3 + \\lambda`` (hysteresis, codimension ``1``), ``x^2 + \\lambda^3`` (asymmetric cusp, codimension ``2``), ``x^4 - \\lambda`` (quartic fold, codimension ``2``), and ``x^3 + \\lambda^2`` (winged cusp, codimension ``3``).",
+    "source": "For Lyapunov–Schmidt reduction and the complete recognition table of one-state-variable contact-equivalence singularities see [Golubitsky1985](@cite), Chapter I, Section 3, pp. 25–38, and Chapter IV, Table 2.3, pp. 196–198, together with [Golubitsky1979a](@cite).",
+    "use": "Compute the reduced derivatives with [`lyapunov_schmidt`](@ref) and classify the singularity with [`classify_singularity`](@ref).",
+    "covers": [
+      "lyapunov-schmidt-singularities"
+    ]
+  },
+  {
+    "key": "kuznetsov-normal-forms",
+    "name": "Exact Taylor-jet automatic-differentiation Kuznetsov projection normal forms",
+    "equation": "\\begin{aligned} l_1 &= \\frac{1}{2\\omega_0} \\mathrm{Re}\\left( \\langle p, C(q, q, \\bar{q}) \\rangle - 2 \\langle p, B(q, A^{-1} B(q, \\bar{q})) \\rangle + \\langle p, B(\\bar{q}, (2 i\\omega_0 I - A)^{-1} B(q, q)) \\rangle \\right) \\\\ c &= \\frac{1}{6} \\langle p, C(q, q, q) + 3 B(q, h_2) \\rangle \\\\ a &= \\frac{1}{2} \\langle p_1, B(q_0, q_0) \\rangle, \\quad b = \\langle p_0, B(q_0, q_0) \\rangle + \\langle p_1, B(q_0, q_1) \\rangle \\\\ M_k(v_1, \\ldots, v_k) &= \\frac{1}{2^{k-1} k!} \\sum_{s} (s_2 \\cdots s_k)\\, D^k f(u) (v_1 + \\sum_{j=2}^k s_j v_j)^k \\end{aligned}",
+    "symbols": [
+      [
+        "B",
+        "Symmetric second directional derivative ``D^2 f(u, \\alpha)[v_1, v_2]`` evaluated by exact polarized Taylor jets",
+        "1"
+      ],
+      [
+        "C",
+        "Symmetric third directional derivative ``D^3 f(u, \\alpha)[v_1, v_2, v_3]`` evaluated by exact polarized Taylor jets",
+        "1"
+      ],
+      [
+        "D",
+        "Symmetric fourth directional derivative ``D^4 f(u, \\alpha)[v_1, \\ldots, v_4]`` needed for Bautin ``l_2``",
+        "1"
+      ],
+      [
+        "E",
+        "Symmetric fifth directional derivative ``D^5 f(u, \\alpha)[v_1, \\ldots, v_5]`` needed for Bautin ``l_2``",
+        "1"
+      ],
+      [
+        "ℓ_1",
+        "First Lyapunov coefficient determining supercritical (``l_1 < 0``) versus subcritical (``l_1 > 0``) Hopf bifurcation",
+        "1"
+      ],
+      [
+        "ℓ_2",
+        "Second Lyapunov coefficient at a Bautin (generalized Hopf) point governing the fold-of-cycles curve",
+        "1"
+      ],
+      [
+        "a",
+        "Quadratic fold or Bogdanov–Takens normal-form coefficient",
+        "1"
+      ],
+      [
+        "b",
+        "Linear-quadratic Bogdanov–Takens normal-form coefficient",
+        "1"
+      ],
+      [
+        "c",
+        "Cubic cusp normal-form coefficient",
+        "1"
+      ]
+    ],
+    "describes": "Kuznetsov's projection method evaluates every critical normal-form coefficient directly in the original ``\\mathbb{R}^n`` coordinates without transforming the entire vector field into Jordan form. Replacing finite differences with exact dyadic signed polarization over univariate `WaveContinuation.ContinuationJet` Taylor series evaluates ``B, C, D, E`` and all mixed parameter derivatives to full precision across `Float32`, `Float64`, `Double64`, and `BigFloat`, eliminating the step-size cancellation that degrades third- through fifth-order derivatives in finite-difference suites.",
+    "assumes": "The vector field is smooth of class ``C^5`` (for Bautin ``l_2``) or ``C^3`` (for all other codimension-one and codimension-two normal forms), and the callback supports generic Julia scalar arithmetic.",
+    "suits": "Use exact Taylor-jet projection normal forms to determine criticality, stability of bifurcating branches, Bogdanov–Takens parameter unfoldings ``(K_{10}, K_{01}, K_{02}, K_{11})``, Bautin ``l_2``, Zero–Hopf Gavrilov–Guckenheimer cases, Double–Hopf simple versus difficult dynamics, and Hopf-to-cycle initial seeds.",
+    "conserves": "Under the Hermitian inner product ``\\langle u, v \\rangle = \\bar{u}^T v``, biorthogonal normalization ``\\langle p, q \\rangle = 1`` makes every critical cubic or quintic sign (`c`, `l_1`, `l_2`, `s`, `θ`, `δ`) invariant under linear changes of state coordinates (the quadratic fold coefficient `a` reverses sign under `q, p ↦ −q, −p`).",
+    "solutions": "On the Stuart–Landau Hopf normal form ``\\dot{z} = (\\alpha + i\\omega) z - z|z|^2`` with ``\\max_j |q_j| = 1/2``, ``l_1 = -1/\\omega``; on the Bautin normal form ``\\dot{z} = (\\alpha_1 + i) z + \\alpha_2 z|z|^2 + s z|z|^4``, ``l_1 = 0`` and ``l_2 = s`` to full 15-digit `Float64`, 31-digit `Double64`, and 75-digit `BigFloat` precision.",
+    "source": "For the dimension-independent projection formulas for all codimension-one and codimension-two equilibrium normal forms see [Kuznetsov1999b](@cite) and [Kuznetsov2023a](@cite), Chapters 5, 8 and 10, pp. 176–198, 305–385 and 539–575. For Bogdanov–Takens parameter unfolding coefficients ``K_{10}, K_{01}, K_{02}, K_{11}`` see [Bosschaert2024](@cite), pp. 421–427. For Taylor-series arithmetic see [Hairer1993a](@cite), pp. 47–49.",
+    "use": "Call [`fold_normal_form`](@ref), [`hopf_normal_form`](@ref), [`cusp_normal_form`](@ref), [`bogdanov_takens_normal_form`](@ref), [`bautin_normal_form`](@ref), [`zero_hopf_normal_form`](@ref), [`double_hopf_normal_form`](@ref), and [`switch_hopf_to_cycle`](@ref).",
+    "covers": [
+      "kuznetsov-normal-forms"
+    ]
+  },
+  {
+    "key": "reversible-hamiltonian-spatial",
+    "name": "Haragus–Iooss reversible and Hamiltonian spatial-dynamics center-manifold reductions",
+    "equation": "\\begin{aligned} u_x &= F(u, \\mu), \\quad R F(u, \\mu) = -F(R u, \\mu), \\quad R^2 = I \\\\ A_x &= B, \\quad B_x = c_1 \\mu A + c_2 A^2 + d A B + c_3 A^3 + O(\\mu^2 |A| + |\\mu| |A|^2 + |A|^4 + |B|^2) \\\\ A_x &= i k_0 A + B + i A P(\\mu, |A|^2, K), \\quad B_x = i k_0 B + i B P(\\mu, |A|^2, K) + A Q(\\mu, |A|^2, K) \\end{aligned}",
+    "symbols": [
+      [
+        "x",
+        "Spatial travelling-wave coordinate playing the role of evolution variable",
+        "1"
+      ],
+      [
+        "R",
+        "Linear spatial-reversing involution satisfying ``R^2 = I``",
+        "1"
+      ],
+      [
+        "c_1",
+        "Linear bifurcation slope of the reversible ``0^{2+}`` (Korteweg–de Vries) or ``0^{2-}`` normal form",
+        "1"
+      ],
+      [
+        "c_2",
+        "Quadratic solitary-wave coefficient (nonzero for ``0^{2+}`` ``\\mathrm{sech}^2`` waves)",
+        "1"
+      ],
+      [
+        "c_3",
+        "Cubic coefficient controlling symmetric ``\\mathrm{sech}`` solitary waves when ``c_2 = 0``",
+        "1"
+      ],
+      [
+        "k_0",
+        "Critical spatial wavenumber at a reversible ``(i k_0)^2`` Hamiltonian–Hopf collision",
+        "1"
+      ],
+      [
+        "K",
+        "Reversible angular-momentum invariant ``(i/2)(A\\bar{B} - \\bar{A} B)``",
+        "1"
+      ],
+      [
+        "q_2",
+        "Cubic coefficient of ``Q(\\mu, |A|^2, K) = q_1 \\mu + q_2 |A|^2 + q_3 K``; ``q_2 < 0`` produces focusing bright envelope solitary waves",
+        "1"
+      ]
+    ],
+    "describes": "Viewing steady travelling water waves as evolution in the horizontal coordinate ``x`` produces reversible (often Hamiltonian) dynamical systems whose homoclinic orbits correspond to solitary waves and wave packets. Center-manifold reduction at ``0^{2+}``, ``0^{2-}``, ``(i k_0)^2`` Hamiltonian–Hopf, and ``0^2(i k_0)`` spatial resonances extracts exact normal-form coefficients via Taylor-jet AD and builds asymptotic solitary or bright envelope predictors ready for `WaveOrbits`.",
+    "assumes": "The linear involution satisfies ``R^2 = I`` and ``R F(u, \\mu) = -F(R u, \\mu)``, and the remaining spatial spectrum stays bounded away from the imaginary axis.",
+    "suits": "Use reversible spatial-dynamics reductions to predict solitary-wave onset (`0²⁺`), envelope-solitary focusing versus defocusing thresholds (`(i k₀)²`), and generalized solitary waves with oscillatory tails (`0²(i k₀)`) in capillary–gravity water waves and fourth-order dispersive models.",
+    "conserves": "Every reduced normal form anticommutes with the induced reversing involution ``R`` (`F(R u) = −R F(u)`, with `R(A, B) = (A, −B)` for `0²⁺` and `R(A, B) = (Ā, −B̄)` for `(i k₀)²`), guaranteeing symmetric bright envelope homoclinic orbits whenever ``q_2 < 0`` and ``q_1 \\mu > 0``.",
+    "solutions": "In the fourth-order Kawahara–Swift–Hohenberg ODE ``u'''' + P u'' + u - \\nu u^2 + \\gamma u^3 = 0`` at the imaginary collision ``P = +2`` (`k_0 = 1`), the exact focusing coefficient is ``q_2 = (3/4)\\gamma - (19/18)\\nu^2``, yielding ``q_2 = -19/18`` for ``(\\nu, \\gamma) = (1, 0)`` and switching sign at ``\\nu_c = \\sqrt{27/38}`` when ``\\gamma = 1``.",
+    "source": "For reversible center-manifold theory and normal forms `0²⁺`, `0²⁻`, `(i k₀)²` and `0²(i k₀)` see [Kirchgassner1982](@cite), [Iooss1992](@cite), [Iooss1993](@cite), [Haragus2011](@cite), Chapter 4, Sections 4.3.1–4.3.4, pp. 180–228, [Dias1993](@cite), [Dias2003a](@cite), [Buffoni1996a](@cite), and [Groves2004](@cite).",
+    "use": "Construct [`SpatialDynamicsSystem`](@ref) (or built-in [`kdv_spatial_system`](@ref), [`kawahara_spatial_system`](@ref), [`water_wave_reversible_system`](@ref)), verify symmetry with [`check_reversibility`](@ref), compute [`reversible_02_normal_form`](@ref), [`hamiltonian_hopf_normal_form`](@ref), or [`reversible_02_hopf_normal_form`](@ref), and seed `WaveOrbits` with [`reversible_02_solitary_predictor`](@ref) and [`hamiltonian_hopf_envelope_predictor`](@ref).",
+    "covers": [
+      "reversible-hamiltonian-spatial"
+    ]
+  },
+  {
+    "key": "wilton-ripple-resonance",
+    "name": "Capillary–gravity Wilton ripples and O(2)-equivariant 1:m harmonic resonance",
+    "equation": "\\begin{aligned} c^2(k) &= \\frac{g}{k}(1 + \\tau) \\tanh(k d), \\quad c^2(k) = c^2(m k) \\\\ \\tau_c^{\\mathrm{deep}}(m) &= \\frac{1}{m}, \\quad \\tau_c(m, k d) = \\frac{m \\tanh(k d) - \\tanh(m k d)}{m (m \\tanh(m k d) - \\tanh(k d))} \\\\ 0 &= \\mu A_1 + \\alpha \\bar{A}_1 A_2 + A_1(\\gamma_1 |A_1|^2 + \\gamma_2 |A_2|^2) \\\\ 0 &= (\\mu + \\delta) A_2 + \\beta A_1^2 + A_2(\\gamma_3 |A_1|^2 + \\gamma_4 |A_2|^2) \\end{aligned}",
+    "symbols": [
+      [
+        "m",
+        "Integer harmonic resonance ratio (``m = 2`` for classic Wilton ripples, ``m \\geqslant 3`` for higher resonances)",
+        "1"
+      ],
+      [
+        "τ_c",
+        "Critical wavenumber Bond number ``\\sigma k^2 / (\\rho g)`` where the fundamental and ``m``-th harmonic share one phase speed (depth Bond number is ``\\tau_c / (k d)^2``)",
+        "1"
+      ],
+      [
+        "k d",
+        "Dimensionless depth parameter (``k d \\to \\infty`` in deep water)",
+        "1"
+      ],
+      [
+        "A_1",
+        "Complex Fourier amplitude of the fundamental harmonic ``e^{i k x}``",
+        "1"
+      ],
+      [
+        "A_2",
+        "Complex Fourier amplitude of the resonant harmonic ``e^{i m k x}``",
+        "1"
+      ],
+      [
+        "α",
+        "Quadratic triad coupling coefficient in the ``1:2`` ``O(2)``-equivariant normal form",
+        "1"
+      ],
+      [
+        "β",
+        "Quadratic self-interaction coefficient driving the second harmonic at ``1:2`` resonance",
+        "1"
+      ]
+    ],
+    "describes": "When surface tension matches the phase speed of a fundamental wave and its ``m``-th harmonic, classical Stokes expansion diverges through a zero denominator and the steady periodic bifurcation splits into a resonant ``O(2)``-equivariant mode interaction. For ``1:2`` Wilton ripples in deep water (``\\tau_c = 1/2``), two distinct symmetric travelling-wave branches (elevation-crested and dimpled-crested) bifurcate simultaneously at order ``O(\\epsilon)`` instead of ``O(\\epsilon^2)``.",
+    "assumes": "Inviscid irrotational capillary–gravity flow over a flat horizontal bed of depth ``d`` (finite or infinite) with smooth periodic surface profiles near the linear dispersion crossing.",
+    "suits": "Use the Wilton-ripple resonance analyzer to compute exact critical Bond numbers across arbitrary depth, derive the two-mode resonant normal form, and generate elevation and dimpled initial guesses for steady periodic wave solvers.",
+    "conserves": "Spatial reflection and periodic shift invariance (`O(2)` equivariance) force the reduced bifurcation equations to preserve phase-difference locking ``\\mathrm{arg}(A_2) - m \\mathrm{arg}(A_1)`` equal to `0` or `π` modulo `2π` on symmetric branches.",
+    "solutions": "In deep water the exact critical wavenumber Bond number is ``\\tau_c = 1/m`` (`1/2` for `1:2` Wilton ripples, `1/3` for `1:3`); at `1:2` resonance the quadratic triad yields the classic coexisting elevation and dimpled branches ``a_2 = \\pm a_1 / 2`` with opposite linear speed corrections.",
+    "source": "For the original deep-water `1:2` ripple expansion see [Wilton1915](@cite) and [McGoldrick1970](@cite), pp. 193–200. For finite-depth `1:m` capillary–gravity dispersion and resonances see [Trichtchenko2016](@cite), equations (1)–(3), and [Langer2024](@cite), pp. 97–126. For the `O(2)`-equivariant `1:2` normal form see [Haragus2011](@cite), Section 4.2, pp. 166–180.",
+    "use": "Compute critical Bond numbers with [`wilton_critical_bond`](@ref) and build the resonant normal form and coexisting branch seeds with [`wilton_ripple_normal_form`](@ref).",
+    "covers": [
+      "wilton-ripple-resonance"
+    ]
+  },
+  {
+    "key": "limit-cycle-bifurcations",
+    "name": "Periodic-orbit codimension-one and codimension-two bifurcations on collocation meshes",
+    "equation": "\\begin{aligned} v'(\\tau) - T f_u(u(\\tau), \\alpha) v(\\tau) &= 0, \\quad v(1) = \\mu v(0) \\\\ \\psi'(\\tau) + T f_u(u(\\tau), \\alpha)^T \\psi(\\tau) &= 0, \\quad \\psi(1) = \\bar{\\mu}^{-1} \\psi(0), \\quad \\int_0^1 \\langle \\psi(\\tau), v(\\tau) \\rangle\\,d\\tau = 1 \\\\ c_{\\mathrm{PD}} &= \\frac{1}{6} \\int_0^1 \\langle \\psi, C(v, v, v) + 3 B(v, h_2) - 6 a A v \\rangle\\,d\\tau \\end{aligned}",
+    "symbols": [
+      [
+        "u",
+        "Periodic orbit profile on ``\\tau \\in [0, 1]`` from `WaveOrbits.PeriodicOrbit`",
+        "1"
+      ],
+      [
+        "T",
+        "Fundamental period of the limit cycle",
+        "1"
+      ],
+      [
+        "μ",
+        "Critical Floquet multiplier (`+1` for `LPC`, `-1` for `PD`, ``e^{\\pm i\\theta}`` for `NS`)",
+        "1"
+      ],
+      [
+        "v",
+        "Critical periodic, anti-periodic, or Floquet-rotated right eigenfunction",
+        "1"
+      ],
+      [
+        "ψ",
+        "Biorthogonal adjoint eigenfunction normalized in ``L^2([0, 1])``",
+        "1"
+      ],
+      [
+        "b",
+        "Quadratic normal-form coefficient (`b_LPC`) at a fold of limit cycles (`LPC`)",
+        "1"
+      ],
+      [
+        "c",
+        "Cubic normal-form coefficient (`c_PD`) at a period-doubling bifurcation (`PD`)",
+        "1"
+      ],
+      [
+        "d",
+        "First Lyapunov coefficient (`d_NS = Re(c_1)`) in physical time at a Neimark–Sacker torus bifurcation (`NS`; the Poincaré return map scales by ``T``)",
+        "1"
+      ]
+    ],
+    "describes": "Operating directly on `WaveOrbits` Gauss–Legendre collocation discretizations, periodic normalization computes critical right and adjoint eigenfunctions via bordered collocation solves and integrates exact Taylor-jet multilinear forms ``B(\\tau)`` and ``C(\\tau)`` at the Gauss stages. Minimally augmented two-parameter continuation then traces `LPC`, `PD`, and `NS` curves while monitoring all eleven codimension-two cycle singularities (`CP_LC`, `GPD`, `CH`, `R1`–`R4`, `LPPD`, `LPNS`, `PDNS`, `NSNS`).",
+    "assumes": "The periodic orbit is resolved on a Gauss–Legendre collocation mesh with trivial unit multiplier accuracy verified, and the critical Floquet multiplier is simple away from codimension-two points.",
+    "suits": "Use periodic-orbit bifurcation tools to locate folds of cycles, classify supercritical versus subcritical period doubling and torus onset, switch onto period-doubled cycles of period ``2T``, and map two-parameter stability boundaries of limit cycles and time-periodic PDE breathers.",
+    "conserves": "Biorthogonality ``\\int_0^1 \\langle \\psi(\\tau), v(\\tau) \\rangle\\,d\\tau = 1`` and the Floquet boundary condition ``v(1) = \\mu v(0)`` hold across the collocation mesh to working precision, independent of the time-shift phase of the cycle.",
+    "solutions": "On the Bautin oscillator ``\\dot{r} = \\alpha_1 r + \\alpha_2 r^3 - r^5``, ``\\dot{\\theta} = 1``, the fold of positive-radius limit cycles lies exactly on ``\\alpha_1 = -\\alpha_2^2 / 4`` for ``\\alpha_2 > 0`` with radius ``r = \\sqrt{\\alpha_2 / 2}`` and exact quadratic fold coefficient; on a coupled five-dimensional Hopf–torus benchmark, the exact Neimark–Sacker coefficient ``d_{\\mathrm{NS}} = -1/\\pi`` is recovered to full collocation accuracy.",
+    "source": "For bordered cycle continuation and codimension-one/two limit-cycle normal forms see [Govaerts2005](@cite), [Dhooge2008](@cite), [Witte2013](@cite), pp. 722–788, and [Kuznetsov2023a](@cite), Section 10.3, pp. 575–600.",
+    "use": "Detect and locate bifurcations with [`detect_cycle_bifurcations`](@ref) and [`locate_cycle_bifurcation`](@ref), compute normal forms via [`lpc_normal_form`](@ref), [`pd_normal_form`](@ref), and [`ns_normal_form`](@ref), switch via [`switch_period_doubling`](@ref), and trace curves with [`continue_lpc`](@ref), [`continue_pd`](@ref), [`continue_ns`](@ref), and [`cycle_codim2_monitors`](@ref).",
+    "covers": [
+      "limit-cycle-bifurcations"
+    ]
+  },
+  {
+    "key": "phase-response-and-bt-homoclinic",
+    "name": "Continuous adjoint Phase Response Curves (PRC/dPRC) and Bogdanov–Takens homoclinic startup",
+    "equation": "\\begin{aligned} Z'(\\tau) &= -T f_u(u(\\tau), \\alpha)^{T} Z(\\tau), \\quad Z(0) = Z(1), \\quad \\langle Z(\\tau), f(u(\\tau), \\alpha) \\rangle = 1 \\\\ u_{\\mathrm{hom}}(\\xi) &= u_{\\mathrm{saddle}} + \\frac{\\epsilon^2}{a}\\, (U(\\xi) - 2) q_0 + \\frac{\\epsilon^3}{a} U'(\\xi) (q_1 - \\frac{6 b}{7 a} \\ln(\\cosh \\xi)\\, q_0) + O(\\epsilon^4) \\\\ U(\\xi) &= 2 - 6\\,\\mathrm{sech}^2(\\xi), \\quad \\alpha(\\epsilon) = \\alpha_{\\mathrm{BT}} + \\beta_1(\\epsilon) K_{10} + \\beta_2(\\epsilon) K_{01} + \\frac{1}{2}\\beta_2(\\epsilon)^2 K_{02} \\end{aligned}",
+    "symbols": [
+      [
+        "Z",
+        "Continuous adjoint Phase Response Curve measuring linear phase shift ``\\Delta t = \\langle Z(\\tau), \\delta u \\rangle``",
+        "1"
+      ],
+      [
+        "Z'",
+        "Derivative Phase Response Curve (`dPRC`) with respect to normalized phase ``\\tau \\in [0, 1]``",
+        "1"
+      ],
+      [
+        "ε",
+        "Small asymptotic unfolding scale measuring distance from the Bogdanov–Takens point",
+        "1"
+      ],
+      [
+        "q_0",
+        "Critical right eigenvector ``A q_0 = 0`` at the Bogdanov–Takens point",
+        "1"
+      ],
+      [
+        "q_1",
+        "Generalized right eigenvector ``A q_1 = q_0`` at the Bogdanov–Takens point",
+        "1"
+      ],
+      [
+        "K",
+        "First- and second-order Bogdanov–Takens parameter-unfolding vectors (`K_10`, `K_01`, `K_02`, `K_11`)",
+        "1"
+      ]
+    ],
+    "describes": "Solving the periodic Malkin adjoint boundary-value problem on the collocation mesh produces the exact continuous Phase Response Curve ``Z(\\tau)`` and its derivative ``Z'(\\tau)`` without finite-difference perturbation shooting. Separately, a converged `BogdanovTakensNormalForm` supplies a third-order Lindstedt–Poincaré or regular-perturbation homoclinic predictor ``(u_{\\mathrm{hom}}, u_{\\mathrm{saddle}}, \\alpha(\\epsilon))`` that plugs directly into `WaveOrbits.solve_connecting_orbit`.",
+    "assumes": "For `PRC`, the autonomous limit cycle has an algebraically simple unit Floquet multiplier. For `BT`-to-homoclinic startup, the Bogdanov–Takens point is nondegenerate (``a b \\neq 0`` and nonsingular parameter-unfolding Jacobian).",
+    "suits": "Use `compute_prc` to quantify phase sensitivity and oscillator synchronization along limit cycles, and use `bt_homoclinic_predictor` with `bt_to_homoclinic_problem` to initialize homoclinic continuation branches automatically from any located Bogdanov–Takens point.",
+    "conserves": "Along the exact continuous `PRC`, the inner product ``\\langle Z(\\tau), f(u(\\tau), \\alpha) \\rangle`` stays identically constant (`1` in time units or `2π/T` in angular phase); measuring its maximum deviation across the collocation base nodes provides an immediate check of mesh resolution.",
+    "solutions": "On the Stuart–Landau cycle of radius ``r_0 = \\sqrt{p}`` and period ``2\\pi``, the exact Phase Response Curve is ``Z(\\tau) = r_0^{-1}(-\\sin(2\\pi\\tau), \\cos(2\\pi\\tau))``. On the position-unfolded Bogdanov–Takens test family ``\\dot{u}_1 = u_2``, ``\\dot{u}_2 = \\alpha_1 + \\alpha_2 u_1 + u_1^2 - u_1 u_2``, the homoclinic curve follows ``\\alpha_1 = -(6/25)\\alpha_2^2 + O(|\\alpha_2|^3)`` for ``\\alpha_2 < 0``.",
+    "source": "For continuous adjoint Phase Response Curves via collocation see [Ermentrout1996](@cite), [Govaerts2006](@cite), and [Dhooge2008](@cite). For Bogdanov–Takens homoclinic startup predictors see [BEYN1994](@cite), [Al-Hdaibat2016](@cite), pp. 952–980, and [Bosschaert2024](@cite), pp. 410–439.",
+    "use": "Compute [`compute_prc`](@ref) on any `WaveOrbits.PeriodicOrbit`, and initialize homoclinic orbits from a [`BogdanovTakensNormalForm`](@ref) with [`bt_homoclinic_predictor`](@ref) and [`bt_to_homoclinic_problem`](@ref).",
+    "covers": [
+      "phase-response-and-bt-homoclinic"
+    ]
+  },
+  {
+    "key": "discrete-map-bifurcations",
+    "name": "Discrete and Poincaré return-map bifurcations and strong resonances",
+    "equation": "\\begin{aligned} x_{n+1} &= G^{(k)}(x_n, \\alpha), \\quad \\mathrm{det}(A - I) = 0, \\quad \\mathrm{det}(A + I) = 0, \\quad \\mathrm{prod}(|\\mu|^2 - 1) = 0 \\\\ b_{\\mathrm{PD}} &= \\frac{1}{6} \\langle p, C(q, q, q) + 3 B(q, (I - A)^{-1} B(q, q)) \\rangle \\\\ d_{\\mathrm{NS}} &= \\frac{1}{2} \\mathrm{Re}\\left( e^{-i\\theta} ( \\langle p, C(q, q, \\bar{q}) \\rangle + 2 \\langle p, B(q, (I - A)^{-1} B(q, \\bar{q})) \\rangle + \\langle p, B(\\bar{q}, (e^{2i\\theta} I - A)^{-1} B(q, q)) \\rangle ) \\right) \\end{aligned}",
+    "symbols": [
+      [
+        "G",
+        "Smooth discrete map or Poincaré return map ``\\mathbb{R}^n \\times \\mathbb{R}^m \\to \\mathbb{R}^n``",
+        "1"
+      ],
+      [
+        "k",
+        "Period (iterate count) of the fixed point or cycle ``G^{(k)}(x, \\alpha) = x``",
+        "1"
+      ],
+      [
+        "A",
+        "Jacobian ``D_x G^{(k)}(x, \\alpha)`` evaluated automatically through exact chain-rule Taylor jets",
+        "1"
+      ],
+      [
+        "b",
+        "Cubic period-doubling normal-form coefficient (`b_PD > 0` supercritical in Kuznetsov's map sign convention, verified on the logistic map)",
+        "1"
+      ],
+      [
+        "d",
+        "First Lyapunov coefficient (`d_NS`) of the discrete Neimark–Sacker bifurcation",
+        "1"
+      ],
+      [
+        "θ",
+        "Critical rotation angle of ``\\mu = e^{\\pm i\\theta}``; rational multiples ``0, \\pi, 2\\pi/3, \\pi/2`` trigger strong resonances `R1`–`R4`",
+        "1"
+      ]
+    ],
+    "describes": "Discrete dynamical systems and Poincaré return maps undergo fold (`LP_map`), flip (`PD_map`), and Neimark–Sacker (`NS_map`) bifurcations detected via ``\\mathrm{det}(A - I)``, ``\\mathrm{det}(A + I)``, and the product of ``|\\mu|^2 - 1`` over complex upper-half-plane multiplier pairs (avoiding real neutral saddles and off-unit-circle reciprocal quadruples). Exact polarized Taylor jets evaluate all codimension-one and codimension-two normal forms including Chenciner `l_2` and the strong resonances `R1`, `R2`, `R3`, and `R4` (with complex Arnol'd parameter `A`).",
+    "assumes": "The map ``G`` is smooth of class ``C^5`` (for Chenciner `CH_map`) or ``C^3`` (for `LP_map`, `PD_map`, `NS_map`, `R1`–`R4`), and the iterated fixed point is isolated.",
+    "suits": "Use `DiscreteMapSystem` (or build one from an ODE via `poincare_map_system`) to trace fixed points and period-`k` cycles, switch across period-doubling cascades, continue fold/flip/Neimark–Sacker curves in two parameters, and classify all eleven codimension-two map organizing centers.",
+    "conserves": "Chain-rule Taylor-jet propagation differentiates arbitrary iterates ``G^{(k)}`` without symbolic expansion or finite-difference drift across `Float32`, `Float64`, `Double64`, and `BigFloat`.",
+    "solutions": "The logistic map ``x_{n+1} = \\alpha x_n (1 - x_n)`` undergoes a supercritical flip at ``\\alpha = 3, x = 2/3``; the Hénon map ``(x, y) \\to (a - x^2 + b y, x)`` undergoes a flip at ``a = 3(1 - b)^2 / 4``; the rotational normal-form map tests exact `d_NS`, Chenciner `l_2`, and `R4` resonance transitions across ``|A| = 1``.",
+    "source": "For discrete-map normal forms, strong resonances `R1`–`R4` and MatContM bordered algorithms see [Kuznetsov2005a](@cite), pp. 1932–1954, [Krauskopf2007](@cite), Chapter 2, and [Kuznetsov2023a](@cite), Chapters 4, 9 and 10, pp. 125–175, 405–465 and 601–635.",
+    "use": "Construct [`DiscreteMapSystem`](@ref) or [`poincare_map_system`](@ref), continue iterates with [`map_fixed_point_problem`](@ref), locate and continue curves with [`detect_map_bifurcations`](@ref), [`continue_map_fold`](@ref), [`continue_map_flip`](@ref), [`continue_map_neimark_sacker`](@ref), and compute normal forms with [`map_fold_normal_form`](@ref), [`map_flip_normal_form`](@ref), [`map_neimark_sacker_normal_form`](@ref), and [`map_resonance_normal_form`](@ref).",
+    "covers": [
+      "discrete-map-bifurcations"
+    ]
+  },
+  {
+    "key": "equivariant-pde-snaking",
+    "name": "Equivariant PDE symmetry-breaking branching and homoclinic snaking",
+    "equation": "\\begin{aligned} F(\\gamma u, \\alpha) &= \\gamma F(u, \\alpha), \\quad \\mathrm{dim}\\,V_{S} = 1 \\\\ 0 &= r u - (1 + \\Delta)^2 u + \\nu u^2 - u^3, \\quad 0 = r u - (1 + \\partial_x^2)^2 u + b_3 u^3 - u^5 \\\\ 0 &= \\lambda \\sum_j m_{ij} x_j + \\frac{1}{2} \\sum_{j,k} q_{ijk} x_j x_k + \\frac{1}{6} \\sum_{j,k,l} c_{ijkl} x_j x_k x_l + O(\\lambda^2 \\lVert x \\rVert + |\\lambda| \\lVert x \\rVert^2 + \\lVert x \\rVert^4) \\end{aligned}",
+    "symbols": [
+      [
+        "Γ",
+        "Symmetry group (`Z₂`, `O(2)`, `D_n`, `D₄`, `D₆`) commuting with the PDE operator",
+        "1"
+      ],
+      [
+        "S",
+        "Axial isotropy subgroup whose fixed subspace ``\\mathrm{Fix}(S)`` intersects ``\\mathrm{ker}\\, F_u`` in one dimension",
+        "1"
+      ],
+      [
+        "r",
+        "Primary linear bifurcation parameter of the Swift–Hohenberg PDE",
+        "1"
+      ],
+      [
+        "ν",
+        "Quadratic symmetry-breaking coefficient controlling transcritical hexagons and subcritical snaking",
+        "1"
+      ],
+      [
+        "b_3",
+        "Focusing cubic coefficient in the cubic–quintic Swift–Hohenberg equation",
+        "1"
+      ],
+      [
+        "L_0",
+        "Even-parity localized homoclinic snaking branch (crest-centered in quadratic–cubic Swift–Hohenberg)",
+        "1"
+      ],
+      [
+        "L_π",
+        "Second localized homoclinic snaking branch (odd reflection-symmetric in cubic–quintic Swift–Hohenberg; trough-centered even in quadratic–cubic)",
+        "1"
+      ]
+    ],
+    "describes": "When a PDE equilibrium loses stability with a multi-dimensional kernel forced by spatial symmetry (`O(2)`, `D₄`, `D₆`), the Equivariant Branching Lemma guarantees one emerging branch for every axial isotropy subgroup. Exact Taylor-jet evaluation of the reduced quadratic and cubic Algebraic Bifurcation Equations (`ABEs`) separates rolls, squares and transcritical hexagons (`H⁺`/`H⁻`), while spectral continuation of the Swift–Hohenberg PDE traces the intertwined `L_0` and `L_π` homoclinic snaking ladders and switches onto asymmetric connecting rungs.",
+    "assumes": "The spatial discretization preserves the discrete symmetry generators to machine precision, and the primary bifurcation occurs at an isolated critical wavenumber with finite-dimensional kernel.",
+    "suits": "Use `EquivariantPDESystem` to verify discrete equivariance, decompose multi-dimensional kernels into axial isotropy subgroups, solve the reduced algebraic bifurcation equations, switch onto rolls, squares, hexagons or localized patterns, and map 1D homoclinic snaking windows.",
+    "conserves": "Every symmetry-adapted branch stays inside its fixed-point subspace ``\\mathrm{Fix}(S)`` up to roundoff unless an explicit symmetry-breaking pitchfork (such as an asymmetric rung bifurcation on a snaking curve) is switched onto.",
+    "solutions": "In the 1D Swift–Hohenberg PDE ``0 = r u - (1 + \\partial_x^2)^2 u + \\nu u^2 - u^3`` on a periodic domain of length ``L = 2\\pi n``, rolls bifurcate from ``u = 0`` at ``r = 0`` with exact subcritical/supercritical transition at ``\\nu_c = \\sqrt{27/38}``; on a 2D hexagonal lattice (`D₆`), transcritical hexagons bifurcate with nonzero quadratic `ABE` coupling while rolls bifurcate via a pitchfork.",
+    "source": "For the Equivariant Branching Lemma and `O(2)`, `D₄`, `D₆` isotropy lattices see [Golubitsky1988](@cite), Chapters XIII–XV, pp. 77–260. For PDE algebraic bifurcation equations and branch switching see [Uecker2014](@cite) and [Dohnal2014](@cite). For Swift–Hohenberg pattern selection and homoclinic snaking see [Swift1977](@cite), [Burke2006](@cite), [Burke2007](@cite), and [Lloyd2008](@cite), pp. 1049–1100.",
+    "use": "Build symmetric problems with [`EquivariantPDESystem`](@ref), [`swift_hohenberg_1d_system`](@ref), or [`swift_hohenberg_2d_system`](@ref), analyze kernels via [`kernel_isotropy_subgroups`](@ref) and [`algebraic_bifurcation_equations`](@ref), switch branches via [`switch_equivariant_branch`](@ref), and trace snaking ladders with [`continue_snaking_1d`](@ref).",
+    "covers": [
+      "equivariant-pde-snaking"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaveBifurcations"
+uuid = "c530e4a4-9205-4667-91b3-2e0640099d86"
+license = "AGPL-3.0-only"
+version = "0.1.0"
+authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+WaveContinuation = "0594c88b-798d-4a06-8836-c31d5322f5b1"
+WaveOrbits = "d9bff23f-11a3-4717-ad97-90bf50a1a1d1"
+
+
+[compat]
+LinearAlgebra = "1.10"
+WaterWaveBase = "0.1"
+WaveContinuation = "0.1"
+WaveOrbits = "0.1"
+julia = "1.10"

@@ -1,0 +1,1261 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 418.54025 368.038792" role="img" aria-label="Four key frames of the critical eigenvalues collapsing through the Bogdanov–Takens point from an imaginary Hopf pair onto a real neutral saddle pair." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_equilibria_anim-figure_1">
+  <g id="tut_equilibria_anim-patch_1">
+   <path d="M 0 368.038792  L 418.54025 368.038792  L 418.54025 0  L 0 0  L 0 368.038792  z " fill="none" />
+  </g>
+  <g id="tut_equilibria_anim-axes_1">
+   <g id="tut_equilibria_anim-patch_2">
+    <path d="M 31.26125 89.212189  L 195.70025 89.212189  L 195.70025 26.583709  L 31.26125 26.583709  L 31.26125 89.212189  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_1">
+    <path d="M 31.26125 57.897949  L 195.70025 57.897949  " clip-path="url(#tut_equilibria_anim-p1df31334e6)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_2">
+    <path d="M 113.48075 89.212189  L 113.48075 26.583709  " clip-path="url(#tut_equilibria_anim-p1df31334e6)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_1">
+    <g id="tut_equilibria_anim-xtick_1">
+     <g id="tut_equilibria_anim-line2d_3">
+      <defs>
+       <path id="tut_equilibria_anim-m8bdcf7c971" d="M 0 0  L 0 2.4  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="64.758083" y="89.212189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_1">
+      <g transform="translate(58.425583 98.512056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_equilibria_anim-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="tut_equilibria_anim-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="tut_equilibria_anim-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="tut_equilibria_anim-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_2">
+     <g id="tut_equilibria_anim-line2d_4">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="113.48075" y="89.212189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_2">
+      <g transform="translate(109.197 98.512056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_3">
+     <g id="tut_equilibria_anim-line2d_5">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="162.203417" y="89.212189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_3">
+      <g transform="translate(157.919667 98.512056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_4">
+     <g transform="translate(106.84075 106.839572) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_equilibria_anim-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="tut_equilibria_anim-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_equilibria_anim-LinLibertineOI-3bb" d="M 3194 384  L 3085 493  C 2918 326 2829 314 2701 314  C 2515 314 2496 531 2451 1370  L 2342 3642  C 2310 4397 1990 4467 1818 4467  C 1581 4467 1344 4269 1133 4026  L 1210 3917  C 1350 4013 1517 4077 1670 4077  C 1837 4077 2035 3942 2080 3059  L 2093 2784  L 134 0  L 262 -77  C 403 -26 563 -6 730 0  L 2112 2323  L 2189 806  C 2214 211 2291 -77 2592 -77  C 2765 -77 3027 134 3194 384  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-52" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(58.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(116.450253 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_2">
+    <g id="tut_equilibria_anim-ytick_1">
+     <g id="tut_equilibria_anim-line2d_6">
+      <defs>
+       <path id="tut_equilibria_anim-m41e12fd33f" d="M 0 0  L -2.4 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="85.127723" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_5">
+      <g transform="translate(14.49625 87.727656) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_2">
+     <g id="tut_equilibria_anim-line2d_7">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="57.897949" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_6">
+      <g transform="translate(18.59375 60.497882) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_3">
+     <g id="tut_equilibria_anim-line2d_8">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="30.668175" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_7">
+      <g transform="translate(18.59375 33.268108) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_8">
+     <g transform="translate(10.62375 64.777949) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_equilibria_anim-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+       <path id="tut_equilibria_anim-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-49" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(29.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(121.750241 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_9">
+    <defs>
+     <path id="tut_equilibria_anim-me0a6211b55" d="M 0 2.75  C 0.729309 2.75 1.428845 2.460243 1.944544 1.944544  C 2.460243 1.428845 2.75 0.729309 2.75 0  C 2.75 -0.729309 2.460243 -1.428845 1.944544 -1.944544  C 1.428845 -2.460243 0.729309 -2.75 0 -2.75  C -0.729309 -2.75 -1.428845 -2.460243 -1.944544 -1.944544  C -2.460243 -1.428845 -2.75 -0.729309 -2.75 0  C -2.75 0.729309 -2.460243 1.428845 -1.944544 1.944544  C -1.428845 2.460243 -0.729309 2.75 0 2.75  z " stroke-width="1.35" />
+    </defs>
+    <g clip-path="url(#tut_equilibria_anim-p1df31334e6)">
+     <use xlink:href="#tut_equilibria_anim-me0a6211b55" x="113.48075" y="29.42037" fill="#fbf9f4" stroke="#17365d" stroke-width="1.35" />
+     <use xlink:href="#tut_equilibria_anim-me0a6211b55" x="113.48075" y="86.375528" fill="#fbf9f4" stroke="#17365d" stroke-width="1.35" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_3">
+    <path d="M 31.26125 89.212189  L 31.26125 26.583709  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_4">
+    <path d="M 31.26125 89.212189  L 195.70025 89.212189  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-text_9">
+    <g transform="translate(31.26125 11.042531) scale(0.086 -0.086)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_equilibria_anim-LinLibertineO-48" d="M 3955 781  L 3955 3347  C 3955 3878 4064 3910 4512 3930  C 4550 3968 4550 4102 4512 4141  C 4250 4134 3923 4128 3680 4128  C 3437 4128 3136 4134 2854 4141  C 2816 4102 2816 3968 2854 3930  C 3302 3910 3411 3878 3411 3347  L 3411 2323  L 1222 2323  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1536 4134 1274 4128 947 4128  C 627 4128 365 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 403 -6 710 0 954 0  C 1184 0 1498 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  L 1222 2054  L 3411 2054  L 3411 781  C 3411 250 3302 218 2854 198  C 2816 160 2816 26 2854 -13  C 3142 -6 3443 0 3686 0  C 3923 0 4230 -6 4512 -13  C 4550 26 4550 160 4512 198  C 4064 218 3955 250 3955 781  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-20" transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-48" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-6f" transform="translate(72.999985 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-70" transform="translate(123.399979 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-66" transform="translate(175.299973 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(206.299957 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-70" transform="translate(231.299942 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(283.199936 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-69" transform="translate(328.899933 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(355.999924 0)" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-text_10">
+    <g id="tut_equilibria_anim-patch_5">
+     <path d="M 166.67225 15.001062  L 195.70025 15.001062  Q 197.83225 15.001062 197.83225 12.869062  L 197.83225 5.226406  Q 197.83225 3.094406 195.70025 3.094406  L 166.67225 3.094406  Q 164.54025 3.094406 164.54025 5.226406  L 164.54025 12.869062  Q 164.54025 15.001062 166.67225 15.001062  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(166.67225 10.94975) scale(0.082 -0.082)" fill="#17365d">
+     <defs>
+      <path id="tut_equilibria_anim-LinLibertineOI-3ba" d="M 1011 2061  L 653 461  C 627 333 576 173 576 109  C 576 0 634 -64 838 -64  C 1082 -64 1075 224 1126 461  L 1299 1197  C 1344 1261 1344 1312 1434 1312  C 1491 1312 1549 1267 1562 1235  L 2048 416  C 2266 51 2323 -64 2528 -64  C 2829 -64 3059 115 3206 397  C 3162 448 3117 486 3046 486  C 2944 326 2790 230 2720 230  C 2630 230 2643 301 2522 512  L 1888 1613  L 2214 1958  C 2515 2278 2637 2355 2765 2355  C 2931 2355 2906 2266 3123 2266  C 3213 2266 3418 2387 3418 2586  C 3418 2765 3277 2810 3104 2810  C 2899 2810 2528 2566 2112 2157  L 1690 1734  C 1600 1638 1510 1542 1376 1542  L 1491 2048  C 1549 2298 1632 2541 1632 2650  C 1632 2739 1587 2790 1504 2790  C 1299 2790 998 2746 698 2707  C 653 2656 666 2586 704 2528  L 960 2509  C 1037 2502 1075 2445 1075 2381  C 1075 2317 1056 2240 1011 2061  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-2b" d="M 1600 2784  L 1600 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 1600 1446  L 1600 358  C 1600 301 1651 262 1702 262  C 1798 262 1920 346 1920 422  L 1920 1446  L 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 1920 1766  L 1920 2867  C 1920 2931 1862 2957 1811 2957  C 1747 2957 1600 2867 1600 2784  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" transform="translate(0 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-3d" transform="translate(66.259988 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2b" transform="translate(136.919971 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(191.919955 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(238.41994 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-37" transform="translate(260.419925 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(306.91991 0.59375)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_equilibria_anim-axes_2">
+   <g id="tut_equilibria_anim-patch_6">
+    <path d="M 31.26125 154.858909  L 195.70025 154.858909  L 195.70025 128.260669  L 31.26125 128.260669  L 31.26125 154.858909  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_10">
+    <path d="M 31.26125 141.559789  L 195.70025 141.559789  " clip-path="url(#tut_equilibria_anim-p8328ac5cbf)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_3">
+    <g id="tut_equilibria_anim-xtick_4">
+     <g id="tut_equilibria_anim-line2d_11">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="70.377473" y="154.858909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_11">
+      <g transform="translate(64.044973 164.158776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_equilibria_anim-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_5">
+     <g id="tut_equilibria_anim-line2d_12">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="113.48075" y="154.858909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_12">
+      <g transform="translate(109.197 164.158776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_6">
+     <g id="tut_equilibria_anim-line2d_13">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="156.584027" y="154.858909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_13">
+      <g transform="translate(152.300277 164.158776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_14">
+     <g transform="translate(91.20075 172.486292) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_equilibria_anim-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_equilibria_anim-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_equilibria_anim-LinLibertineOI-3b1" d="M 2688 1210  L 3763 2778  C 3686 2778 3584 2746 3494 2746  C 3405 2746 3302 2778 3213 2778  L 2694 1869  L 2694 1875  L 2694 1933  C 2694 2496 2554 2829 2118 2829  C 1574 2829 768 2432 493 1254  C 448 1069 422 896 422 736  C 422 237 666 -77 1242 -77  C 1651 -77 1984 186 2426 819  L 2419 570  L 2419 518  C 2419 115 2528 -77 2746 -77  C 3002 -77 3187 90 3418 493  L 3270 550  C 3123 358 3046 314 2893 314  C 2765 314 2682 493 2682 819  L 2682 838  L 2688 1210  z M 2029 2611  C 2368 2611 2438 2214 2438 1664  C 2438 1626 2432 1587 2432 1542  L 2432 1408  L 2278 1146  C 1933 531 1594 141 1325 141  C 1030 141 915 384 915 755  C 915 1638 1421 2611 2029 2611  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3b1" transform="translate(469.899918 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(522.099915 -12.375) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_4">
+    <g id="tut_equilibria_anim-ytick_4">
+     <g id="tut_equilibria_anim-line2d_14">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="152.73552" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_15">
+      <g transform="translate(14.49625 155.335453) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_5">
+     <g id="tut_equilibria_anim-line2d_15">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="141.559789" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_16">
+      <g transform="translate(18.59375 144.159722) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_6">
+     <g id="tut_equilibria_anim-line2d_16">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="130.384058" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_17">
+      <g transform="translate(18.59375 132.983991) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_18">
+     <g transform="translate(10.62375 143.599789) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_17">
+    <path d="M 188.911484 131.781024  L 184.044985 132.411912  L 179.178486 133.0428  L 174.311987 133.673688  L 169.445488 134.304576  L 164.578989 134.935464  L 159.71249 135.566352  L 154.845991 136.19724  L 149.979492 136.828128  L 145.112993 137.459016  L 140.246494 138.089905  L 135.379995 138.720793  L 130.513496 139.351681  L 125.646997 139.982569  L 120.780498 140.613457  L 115.913999 141.244345  L 111.047501 141.875233  L 106.181002 142.506121  L 101.314503 143.137009  L 96.448004 143.767897  L 91.581505 144.398785  L 86.715006 145.029673  L 81.848507 145.660561  L 76.982008 146.291449  L 72.115509 146.922337  L 67.24901 147.553225  L 62.382511 148.184113  L 57.516012 148.815001  L 52.649513 149.445889  L 47.783014 150.076777  L 42.916515 150.707665  L 38.050016 151.338553  " clip-path="url(#tut_equilibria_anim-p8328ac5cbf)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_18">
+    <path d="M 188.911484 131.781024  " clip-path="url(#tut_equilibria_anim-p8328ac5cbf)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_19">
+    <defs>
+     <path id="tut_equilibria_anim-me4477e07fc" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " stroke-width="0.75" />
+    </defs>
+    <g clip-path="url(#tut_equilibria_anim-p8328ac5cbf)">
+     <use xlink:href="#tut_equilibria_anim-me4477e07fc" x="188.911484" y="131.781024" fill="#17365d" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_7">
+    <path d="M 31.26125 154.858909  L 31.26125 128.260669  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_8">
+    <path d="M 31.26125 154.858909  L 195.70025 154.858909  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_equilibria_anim-axes_3">
+   <g id="tut_equilibria_anim-patch_9">
+    <path d="M 249.06125 89.212189  L 413.50025 89.212189  L 413.50025 26.583709  L 249.06125 26.583709  L 249.06125 89.212189  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_20">
+    <path d="M 249.06125 57.897949  L 413.50025 57.897949  " clip-path="url(#tut_equilibria_anim-pb3b5e9b104)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_21">
+    <path d="M 331.28075 89.212189  L 331.28075 26.583709  " clip-path="url(#tut_equilibria_anim-pb3b5e9b104)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_5">
+    <g id="tut_equilibria_anim-xtick_7">
+     <g id="tut_equilibria_anim-line2d_22">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="282.558083" y="89.212189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_19">
+      <g transform="translate(276.225583 98.512056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_8">
+     <g id="tut_equilibria_anim-line2d_23">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="331.28075" y="89.212189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_20">
+      <g transform="translate(326.997 98.512056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_9">
+     <g id="tut_equilibria_anim-line2d_24">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="380.003417" y="89.212189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_21">
+      <g transform="translate(375.719667 98.512056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_22">
+     <g transform="translate(324.64075 106.839572) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-52" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(58.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(116.450253 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_6">
+    <g id="tut_equilibria_anim-ytick_7">
+     <g id="tut_equilibria_anim-line2d_25">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="85.127723" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_23">
+      <g transform="translate(232.29625 87.727656) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_8">
+     <g id="tut_equilibria_anim-line2d_26">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="57.897949" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_24">
+      <g transform="translate(236.39375 60.497882) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_9">
+     <g id="tut_equilibria_anim-line2d_27">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="30.668175" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_25">
+      <g transform="translate(236.39375 33.268108) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_26">
+     <g transform="translate(228.42375 64.777949) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-49" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(29.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(121.750241 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_28">
+    <g clip-path="url(#tut_equilibria_anim-pb3b5e9b104)">
+     <use xlink:href="#tut_equilibria_anim-me0a6211b55" x="331.28075" y="46.461078" fill="#fbf9f4" stroke="#17365d" stroke-width="1.35" />
+     <use xlink:href="#tut_equilibria_anim-me0a6211b55" x="331.28075" y="69.33482" fill="#fbf9f4" stroke="#17365d" stroke-width="1.35" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_10">
+    <path d="M 249.06125 89.212189  L 249.06125 26.583709  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_11">
+    <path d="M 249.06125 89.212189  L 413.50025 89.212189  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-text_27">
+    <g transform="translate(249.06125 11.042531) scale(0.086 -0.086)" fill="#1c1c1c">
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-48" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-6f" transform="translate(72.999985 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-70" transform="translate(123.399979 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-66" transform="translate(175.299973 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(206.299957 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-70" transform="translate(231.299942 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(283.199936 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-69" transform="translate(328.899933 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(355.999924 0)" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-text_28">
+    <g id="tut_equilibria_anim-patch_12">
+     <path d="M 384.47225 15.001062  L 413.50025 15.001062  Q 415.63225 15.001062 415.63225 12.869062  L 415.63225 5.226406  Q 415.63225 3.094406 413.50025 3.094406  L 384.47225 3.094406  Q 382.34025 3.094406 382.34025 5.226406  L 382.34025 12.869062  Q 382.34025 15.001062 384.47225 15.001062  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(384.47225 10.94975) scale(0.082 -0.082)" fill="#17365d">
+     <defs>
+      <path id="tut_equilibria_anim-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-3d" transform="translate(66.259988 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2b" transform="translate(136.919971 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(191.919955 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(238.41994 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-31" transform="translate(260.419925 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-31" transform="translate(306.91991 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_equilibria_anim-axes_4">
+   <g id="tut_equilibria_anim-patch_13">
+    <path d="M 249.06125 154.858909  L 413.50025 154.858909  L 413.50025 128.260669  L 249.06125 128.260669  L 249.06125 154.858909  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_29">
+    <path d="M 249.06125 141.559789  L 413.50025 141.559789  " clip-path="url(#tut_equilibria_anim-p69765d1f9a)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_7">
+    <g id="tut_equilibria_anim-xtick_10">
+     <g id="tut_equilibria_anim-line2d_30">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="288.177473" y="154.858909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_29">
+      <g transform="translate(281.844973 164.158776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_11">
+     <g id="tut_equilibria_anim-line2d_31">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="331.28075" y="154.858909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_30">
+      <g transform="translate(326.997 164.158776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_12">
+     <g id="tut_equilibria_anim-line2d_32">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="374.384027" y="154.858909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_31">
+      <g transform="translate(370.100277 164.158776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_32">
+     <g transform="translate(309.00075 172.486292) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3b1" transform="translate(469.899918 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(522.099915 -12.375) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_8">
+    <g id="tut_equilibria_anim-ytick_10">
+     <g id="tut_equilibria_anim-line2d_33">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="152.73552" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_33">
+      <g transform="translate(232.29625 155.335453) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_11">
+     <g id="tut_equilibria_anim-line2d_34">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="141.559789" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_34">
+      <g transform="translate(236.39375 144.159722) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_12">
+     <g id="tut_equilibria_anim-line2d_35">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="130.384058" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_35">
+      <g transform="translate(236.39375 132.983991) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_36">
+     <g transform="translate(228.42375 143.599789) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_36">
+    <path d="M 406.711484 131.781024  L 401.844985 132.411912  L 396.978486 133.0428  L 392.111987 133.673688  L 387.245488 134.304576  L 382.378989 134.935464  L 377.51249 135.566352  L 372.645991 136.19724  L 367.779492 136.828128  L 362.912993 137.459016  L 358.046494 138.089905  L 353.179995 138.720793  L 348.313496 139.351681  L 343.446997 139.982569  L 338.580498 140.613457  L 333.713999 141.244345  L 328.847501 141.875233  L 323.981002 142.506121  L 319.114503 143.137009  L 314.248004 143.767897  L 309.381505 144.398785  L 304.515006 145.029673  L 299.648507 145.660561  L 294.782008 146.291449  L 289.915509 146.922337  L 285.04901 147.553225  L 280.182511 148.184113  L 275.316012 148.815001  L 270.449513 149.445889  L 265.583014 150.076777  L 260.716515 150.707665  L 255.850016 151.338553  " clip-path="url(#tut_equilibria_anim-p69765d1f9a)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_37">
+    <path d="M 406.711484 131.781024  L 401.844985 132.411912  L 396.978486 133.0428  L 392.111987 133.673688  L 387.245488 134.304576  L 382.378989 134.935464  L 377.51249 135.566352  L 372.645991 136.19724  L 367.779492 136.828128  L 362.912993 137.459016  L 358.046494 138.089905  L 353.179995 138.720793  L 348.313496 139.351681  L 343.446997 139.982569  " clip-path="url(#tut_equilibria_anim-p69765d1f9a)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_38">
+    <g clip-path="url(#tut_equilibria_anim-p69765d1f9a)">
+     <use xlink:href="#tut_equilibria_anim-me4477e07fc" x="343.446997" y="139.982569" fill="#17365d" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_14">
+    <path d="M 249.06125 154.858909  L 249.06125 128.260669  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_15">
+    <path d="M 249.06125 154.858909  L 413.50025 154.858909  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_equilibria_anim-axes_5">
+   <g id="tut_equilibria_anim-patch_16">
+    <path d="M 31.26125 277.852189  L 195.70025 277.852189  L 195.70025 215.223709  L 31.26125 215.223709  L 31.26125 277.852189  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_39">
+    <path d="M 31.26125 246.537949  L 195.70025 246.537949  " clip-path="url(#tut_equilibria_anim-p651e9dc164)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_40">
+    <path d="M 113.48075 277.852189  L 113.48075 215.223709  " clip-path="url(#tut_equilibria_anim-p651e9dc164)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_9">
+    <g id="tut_equilibria_anim-xtick_13">
+     <g id="tut_equilibria_anim-line2d_41">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="64.758083" y="277.852189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_37">
+      <g transform="translate(58.425583 287.152056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_14">
+     <g id="tut_equilibria_anim-line2d_42">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="113.48075" y="277.852189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_38">
+      <g transform="translate(109.197 287.152056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_15">
+     <g id="tut_equilibria_anim-line2d_43">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="162.203417" y="277.852189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_39">
+      <g transform="translate(157.919667 287.152056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_40">
+     <g transform="translate(106.84075 295.479572) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-52" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(58.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(116.450253 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_10">
+    <g id="tut_equilibria_anim-ytick_13">
+     <g id="tut_equilibria_anim-line2d_44">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="273.767723" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_41">
+      <g transform="translate(14.49625 276.367656) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_14">
+     <g id="tut_equilibria_anim-line2d_45">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="246.537949" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_42">
+      <g transform="translate(18.59375 249.137882) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_15">
+     <g id="tut_equilibria_anim-line2d_46">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="219.308175" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_43">
+      <g transform="translate(18.59375 221.908108) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_44">
+     <g transform="translate(10.62375 253.417949) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-49" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(29.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(121.750241 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_47">
+    <defs>
+     <path id="tut_equilibria_anim-m8fc81ce694" d="M 0 2.75  C 0.729309 2.75 1.428845 2.460243 1.944544 1.944544  C 2.460243 1.428845 2.75 0.729309 2.75 0  C 2.75 -0.729309 2.460243 -1.428845 1.944544 -1.944544  C 1.428845 -2.460243 0.729309 -2.75 0 -2.75  C -0.729309 -2.75 -1.428845 -2.460243 -1.944544 -1.944544  C -2.460243 -1.428845 -2.75 -0.729309 -2.75 0  C -2.75 0.729309 -2.460243 1.428845 -1.944544 1.944544  C -1.428845 2.460243 -0.729309 2.75 0 2.75  z " stroke-width="1.35" />
+    </defs>
+    <g clip-path="url(#tut_equilibria_anim-p651e9dc164)">
+     <use xlink:href="#tut_equilibria_anim-m8fc81ce694" x="129.332232" y="246.537949" fill="#fbf9f4" stroke="#8e2a3f" stroke-width="1.35" />
+     <use xlink:href="#tut_equilibria_anim-m8fc81ce694" x="97.629268" y="246.537949" fill="#fbf9f4" stroke="#8e2a3f" stroke-width="1.35" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_17">
+    <path d="M 31.26125 277.852189  L 31.26125 215.223709  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_18">
+    <path d="M 31.26125 277.852189  L 195.70025 277.852189  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-text_45">
+    <g transform="translate(31.26125 199.682531) scale(0.086 -0.086)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_equilibria_anim-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="tut_equilibria_anim-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-4e" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(69.899994 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-75" transform="translate(114.599991 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-74" transform="translate(167.699982 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(199.299973 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(236.499969 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-6c" transform="translate(282.199966 0)" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-text_46">
+    <g id="tut_equilibria_anim-patch_19">
+     <path d="M 166.67225 203.641063  L 195.70025 203.641063  Q 197.83225 203.641063 197.83225 201.509063  L 197.83225 193.866406  Q 197.83225 191.734406 195.70025 191.734406  L 166.67225 191.734406  Q 164.54025 191.734406 164.54025 193.866406  L 164.54025 201.509063  Q 164.54025 203.641063 166.67225 203.641063  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(166.67225 199.58975) scale(0.082 -0.082)" fill="#8e2a3f">
+     <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" transform="translate(0 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-3d" transform="translate(66.259988 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" transform="translate(136.919971 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(191.919955 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(238.41994 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(260.419925 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-37" transform="translate(306.91991 0.59375)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_equilibria_anim-axes_6">
+   <g id="tut_equilibria_anim-patch_20">
+    <path d="M 31.26125 343.498909  L 195.70025 343.498909  L 195.70025 316.900669  L 31.26125 316.900669  L 31.26125 343.498909  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_48">
+    <path d="M 31.26125 330.199789  L 195.70025 330.199789  " clip-path="url(#tut_equilibria_anim-pa8facc3d5f)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_11">
+    <g id="tut_equilibria_anim-xtick_16">
+     <g id="tut_equilibria_anim-line2d_49">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="70.377473" y="343.498909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_47">
+      <g transform="translate(64.044973 352.798776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_17">
+     <g id="tut_equilibria_anim-line2d_50">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="113.48075" y="343.498909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_48">
+      <g transform="translate(109.197 352.798776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_18">
+     <g id="tut_equilibria_anim-line2d_51">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="156.584027" y="343.498909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_49">
+      <g transform="translate(152.300277 352.798776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_50">
+     <g transform="translate(91.20075 361.126292) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3b1" transform="translate(469.899918 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(522.099915 -12.375) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_12">
+    <g id="tut_equilibria_anim-ytick_16">
+     <g id="tut_equilibria_anim-line2d_52">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="341.37552" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_51">
+      <g transform="translate(14.49625 343.975453) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_17">
+     <g id="tut_equilibria_anim-line2d_53">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="330.199789" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_52">
+      <g transform="translate(18.59375 332.799722) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_18">
+     <g id="tut_equilibria_anim-line2d_54">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="31.26125" y="319.024058" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_53">
+      <g transform="translate(18.59375 321.623991) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_54">
+     <g transform="translate(10.62375 332.239789) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_55">
+    <path d="M 188.911484 320.421024  L 184.044985 321.051912  L 179.178486 321.6828  L 174.311987 322.313688  L 169.445488 322.944576  L 164.578989 323.575464  L 159.71249 324.206352  L 154.845991 324.83724  L 149.979492 325.468128  L 145.112993 326.099016  L 140.246494 326.729905  L 135.379995 327.360793  L 130.513496 327.991681  L 125.646997 328.622569  L 120.780498 329.253457  L 115.913999 329.884345  L 111.047501 330.515233  L 106.181002 331.146121  L 101.314503 331.777009  L 96.448004 332.407897  L 91.581505 333.038785  L 86.715006 333.669673  L 81.848507 334.300561  L 76.982008 334.931449  L 72.115509 335.562337  L 67.24901 336.193225  L 62.382511 336.824113  L 57.516012 337.455001  L 52.649513 338.085889  L 47.783014 338.716777  L 42.916515 339.347665  L 38.050016 339.978553  " clip-path="url(#tut_equilibria_anim-pa8facc3d5f)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_56">
+    <path d="M 188.911484 320.421024  L 184.044985 321.051912  L 179.178486 321.6828  L 174.311987 322.313688  L 169.445488 322.944576  L 164.578989 323.575464  L 159.71249 324.206352  L 154.845991 324.83724  L 149.979492 325.468128  L 145.112993 326.099016  L 140.246494 326.729905  L 135.379995 327.360793  L 130.513496 327.991681  L 125.646997 328.622569  L 120.780498 329.253457  L 115.913999 329.884345  L 111.047501 330.515233  L 106.181002 331.146121  " clip-path="url(#tut_equilibria_anim-pa8facc3d5f)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_57">
+    <defs>
+     <path id="tut_equilibria_anim-me6bf3883c0" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " stroke-width="0.75" />
+    </defs>
+    <g clip-path="url(#tut_equilibria_anim-pa8facc3d5f)">
+     <use xlink:href="#tut_equilibria_anim-me6bf3883c0" x="106.181002" y="331.146121" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_21">
+    <path d="M 31.26125 343.498909  L 31.26125 316.900669  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_22">
+    <path d="M 31.26125 343.498909  L 195.70025 343.498909  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_equilibria_anim-axes_7">
+   <g id="tut_equilibria_anim-patch_23">
+    <path d="M 249.06125 277.852189  L 413.50025 277.852189  L 413.50025 215.223709  L 249.06125 215.223709  L 249.06125 277.852189  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_58">
+    <path d="M 249.06125 246.537949  L 413.50025 246.537949  " clip-path="url(#tut_equilibria_anim-pb673fa64c6)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_59">
+    <path d="M 331.28075 277.852189  L 331.28075 215.223709  " clip-path="url(#tut_equilibria_anim-pb673fa64c6)" fill="none" stroke-dasharray="3.145,1.36" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.85" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_13">
+    <g id="tut_equilibria_anim-xtick_19">
+     <g id="tut_equilibria_anim-line2d_60">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="282.558083" y="277.852189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_55">
+      <g transform="translate(276.225583 287.152056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_20">
+     <g id="tut_equilibria_anim-line2d_61">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="331.28075" y="277.852189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_56">
+      <g transform="translate(326.997 287.152056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_21">
+     <g id="tut_equilibria_anim-line2d_62">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="380.003417" y="277.852189" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_57">
+      <g transform="translate(375.719667 287.152056) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_58">
+     <g transform="translate(324.64075 295.479572) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-52" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(58.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(116.450253 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_14">
+    <g id="tut_equilibria_anim-ytick_19">
+     <g id="tut_equilibria_anim-line2d_63">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="273.767723" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_59">
+      <g transform="translate(232.29625 276.367656) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_20">
+     <g id="tut_equilibria_anim-line2d_64">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="246.537949" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_60">
+      <g transform="translate(236.39375 249.137882) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_21">
+     <g id="tut_equilibria_anim-line2d_65">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="219.308175" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_61">
+      <g transform="translate(236.39375 221.908108) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_62">
+     <g transform="translate(228.42375 253.417949) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-49" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(29.699997 0.203125)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3bb" transform="translate(121.750241 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_66">
+    <g clip-path="url(#tut_equilibria_anim-pb673fa64c6)">
+     <use xlink:href="#tut_equilibria_anim-m8fc81ce694" x="382.236134" y="246.537949" fill="#fbf9f4" stroke="#8e2a3f" stroke-width="1.35" />
+     <use xlink:href="#tut_equilibria_anim-m8fc81ce694" x="280.325366" y="246.537949" fill="#fbf9f4" stroke="#8e2a3f" stroke-width="1.35" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_24">
+    <path d="M 249.06125 277.852189  L 249.06125 215.223709  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_25">
+    <path d="M 249.06125 277.852189  L 413.50025 277.852189  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-text_63">
+    <g transform="translate(249.06125 199.682531) scale(0.086 -0.086)" fill="#1c1c1c">
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-4e" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(69.899994 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-75" transform="translate(114.599991 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-74" transform="translate(167.699982 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(199.299973 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(236.499969 0)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-6c" transform="translate(282.199966 0)" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-text_64">
+    <g id="tut_equilibria_anim-patch_26">
+     <path d="M 384.47225 203.641063  L 413.50025 203.641063  Q 415.63225 203.641063 415.63225 201.509063  L 415.63225 193.866406  Q 415.63225 191.734406 413.50025 191.734406  L 384.47225 191.734406  Q 382.34025 191.734406 382.34025 193.866406  L 382.34025 201.509063  Q 382.34025 203.641063 384.47225 203.641063  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(384.47225 199.58975) scale(0.082 -0.082)" fill="#8e2a3f">
+     <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" transform="translate(0 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-3d" transform="translate(66.259988 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" transform="translate(136.919971 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(191.919955 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(238.41994 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-37" transform="translate(260.419925 0.59375)" />
+     <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(306.91991 0.59375)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_equilibria_anim-axes_8">
+   <g id="tut_equilibria_anim-patch_27">
+    <path d="M 249.06125 343.498909  L 413.50025 343.498909  L 413.50025 316.900669  L 249.06125 316.900669  L 249.06125 343.498909  z " fill="none" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_67">
+    <path d="M 249.06125 330.199789  L 413.50025 330.199789  " clip-path="url(#tut_equilibria_anim-p33978929bd)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_15">
+    <g id="tut_equilibria_anim-xtick_22">
+     <g id="tut_equilibria_anim-line2d_68">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="288.177473" y="343.498909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_65">
+      <g transform="translate(281.844973 352.798776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_23">
+     <g id="tut_equilibria_anim-line2d_69">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="331.28075" y="343.498909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_66">
+      <g transform="translate(326.997 352.798776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-xtick_24">
+     <g id="tut_equilibria_anim-line2d_70">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m8bdcf7c971" x="374.384027" y="343.498909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_67">
+      <g transform="translate(370.100277 352.798776) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_68">
+     <g transform="translate(309.00075 361.126292) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3b1" transform="translate(469.899918 0.796875)" />
+      <use xlink:href="#tut_equilibria_anim-LinLibertineO-32" transform="translate(522.099915 -12.375) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-matplotlib.axis_16">
+    <g id="tut_equilibria_anim-ytick_22">
+     <g id="tut_equilibria_anim-line2d_71">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="341.37552" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_69">
+      <g transform="translate(232.29625 343.975453) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_23">
+     <g id="tut_equilibria_anim-line2d_72">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="330.199789" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_70">
+      <g transform="translate(236.39375 332.799722) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-ytick_24">
+     <g id="tut_equilibria_anim-line2d_73">
+      <g>
+       <use xlink:href="#tut_equilibria_anim-m41e12fd33f" x="249.06125" y="319.024058" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_equilibria_anim-text_71">
+      <g transform="translate(236.39375 321.623991) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_equilibria_anim-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_equilibria_anim-text_72">
+     <g transform="translate(228.42375 332.239789) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_equilibria_anim-LinLibertineOI-3ba" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-line2d_74">
+    <path d="M 406.711484 320.421024  L 401.844985 321.051912  L 396.978486 321.6828  L 392.111987 322.313688  L 387.245488 322.944576  L 382.378989 323.575464  L 377.51249 324.206352  L 372.645991 324.83724  L 367.779492 325.468128  L 362.912993 326.099016  L 358.046494 326.729905  L 353.179995 327.360793  L 348.313496 327.991681  L 343.446997 328.622569  L 338.580498 329.253457  L 333.713999 329.884345  L 328.847501 330.515233  L 323.981002 331.146121  L 319.114503 331.777009  L 314.248004 332.407897  L 309.381505 333.038785  L 304.515006 333.669673  L 299.648507 334.300561  L 294.782008 334.931449  L 289.915509 335.562337  L 285.04901 336.193225  L 280.182511 336.824113  L 275.316012 337.455001  L 270.449513 338.085889  L 265.583014 338.716777  L 260.716515 339.347665  L 255.850016 339.978553  " clip-path="url(#tut_equilibria_anim-p33978929bd)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_75">
+    <path d="M 406.711484 320.421024  L 401.844985 321.051912  L 396.978486 321.6828  L 392.111987 322.313688  L 387.245488 322.944576  L 382.378989 323.575464  L 377.51249 324.206352  L 372.645991 324.83724  L 367.779492 325.468128  L 362.912993 326.099016  L 358.046494 326.729905  L 353.179995 327.360793  L 348.313496 327.991681  L 343.446997 328.622569  L 338.580498 329.253457  L 333.713999 329.884345  L 328.847501 330.515233  L 323.981002 331.146121  L 319.114503 331.777009  L 314.248004 332.407897  L 309.381505 333.038785  L 304.515006 333.669673  L 299.648507 334.300561  L 294.782008 334.931449  L 289.915509 335.562337  L 285.04901 336.193225  L 280.182511 336.824113  L 275.316012 337.455001  L 270.449513 338.085889  L 265.583014 338.716777  L 260.716515 339.347665  L 255.850016 339.978553  " clip-path="url(#tut_equilibria_anim-p33978929bd)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-line2d_76">
+    <g clip-path="url(#tut_equilibria_anim-p33978929bd)">
+     <use xlink:href="#tut_equilibria_anim-me6bf3883c0" x="255.850016" y="339.978553" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_equilibria_anim-patch_28">
+    <path d="M 249.06125 343.498909  L 249.06125 316.900669  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_equilibria_anim-patch_29">
+    <path d="M 249.06125 343.498909  L 413.50025 343.498909  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_equilibria_anim-p1df31334e6">
+   <rect x="31.26125" y="26.583709" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_equilibria_anim-p8328ac5cbf">
+   <rect x="31.26125" y="128.260669" width="164.439" height="26.59824" />
+  </clipPath>
+  <clipPath id="tut_equilibria_anim-pb3b5e9b104">
+   <rect x="249.06125" y="26.583709" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_equilibria_anim-p69765d1f9a">
+   <rect x="249.06125" y="128.260669" width="164.439" height="26.59824" />
+  </clipPath>
+  <clipPath id="tut_equilibria_anim-p651e9dc164">
+   <rect x="31.26125" y="215.223709" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_equilibria_anim-pa8facc3d5f">
+   <rect x="31.26125" y="316.900669" width="164.439" height="26.59824" />
+  </clipPath>
+  <clipPath id="tut_equilibria_anim-pb673fa64c6">
+   <rect x="249.06125" y="215.223709" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_equilibria_anim-p33978929bd">
+   <rect x="249.06125" y="316.900669" width="164.439" height="26.59824" />
+  </clipPath>
+ </defs>
+</svg>

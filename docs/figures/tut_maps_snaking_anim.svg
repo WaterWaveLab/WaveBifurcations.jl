@@ -1,0 +1,1278 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 418.54025 368.073057" role="img" aria-label="Four key frames of the one-dimensional Swift–Hohenberg localized state adding symmetric roll pairs as the continuation cursor climbs the L0 snaking ladder." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_maps_snaking_anim-figure_1">
+  <g id="tut_maps_snaking_anim-patch_1">
+   <path d="M 0 368.073057  L 418.54025 368.073057  L 418.54025 0  L 0 0  L 0 368.073057  z " fill="none" />
+  </g>
+  <g id="tut_maps_snaking_anim-axes_1">
+   <g id="tut_maps_snaking_anim-patch_2">
+    <path d="M 31.26125 89.246454  L 195.70025 89.246454  L 195.70025 26.617974  L 31.26125 26.617974  L 31.26125 89.246454  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_1">
+    <path d="M 31.26125 57.952336  L 195.70025 57.952336  " clip-path="url(#tut_maps_snaking_anim-pbbf0f82be6)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_1">
+    <g id="tut_maps_snaking_anim-xtick_1">
+     <g id="tut_maps_snaking_anim-line2d_2">
+      <defs>
+       <path id="tut_maps_snaking_anim-m8bdcf7c971" d="M 0 0  L 0 2.4  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="31.26125" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_1">
+      <g transform="translate(29.5105 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_maps_snaking_anim-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_2">
+     <g id="tut_maps_snaking_anim-line2d_3">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="84.039997" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_2">
+      <g transform="translate(80.575747 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_maps_snaking_anim-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_3">
+     <g id="tut_maps_snaking_anim-line2d_4">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="136.818745" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_3">
+      <g transform="translate(133.354495 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_maps_snaking_anim-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_4">
+     <g id="tut_maps_snaking_anim-line2d_5">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="189.597492" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_4">
+      <g transform="translate(186.133242 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_maps_snaking_anim-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_5">
+     <g transform="translate(96.20075 106.873837) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_maps_snaking_anim-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_2">
+    <g id="tut_maps_snaking_anim-ytick_1">
+     <g id="tut_maps_snaking_anim-line2d_6">
+      <defs>
+       <path id="tut_maps_snaking_anim-m41e12fd33f" d="M 0 0  L -2.4 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="85.771796" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_6">
+      <g transform="translate(14.49625 88.371729) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_maps_snaking_anim-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="tut_maps_snaking_anim-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="tut_maps_snaking_anim-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="tut_maps_snaking_anim-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_2">
+     <g id="tut_maps_snaking_anim-line2d_7">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="57.952336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_7">
+      <g transform="translate(18.59375 60.552269) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_3">
+     <g id="tut_maps_snaking_anim-line2d_8">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="30.132876" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_8">
+      <g transform="translate(18.59375 32.73281) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_9">
+     <g transform="translate(10.62375 64.332214) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_maps_snaking_anim-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-28" transform="translate(52.099991 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(81.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-29" transform="translate(129.399963 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_9">
+    <path d="M 31.26125 47.624043  L 32.631575 48.922854  L 34.0019 52.393502  L 35.372225 56.964886  L 36.74255 61.357541  L 38.112875 64.460192  L 39.4832 65.589318  L 40.853525 64.663416  L 42.22385 62.198123  L 43.594175 59.07314  L 44.9645 56.203028  L 46.334825 54.278965  L 47.70515 53.632177  L 49.075475 54.205096  L 50.4458 55.626736  L 51.816125 57.369133  L 53.18645 58.921492  L 54.556775 59.921477  L 55.9271 60.219243  L 57.297425 59.875503  L 58.66775 59.105737  L 60.038075 58.193451  L 61.4084 57.402328  L 62.778725 56.911867  L 64.14905 56.788075  L 65.519375 56.989123  L 66.8897 57.397688  L 68.260025 57.866516  L 69.63035 58.262594  L 71.000675 58.498585  L 72.371 58.546084  L 73.741325 58.431014  L 75.11165 58.215954  L 76.481975 57.976557  L 77.8523 57.779395  L 79.222625 57.666647  L 80.59295 57.650209  L 81.963275 57.714784  L 83.3336 57.827361  L 84.703925 57.949312  L 86.07425 58.047466  L 87.444575 58.101509  L 88.8149 58.106556  L 90.185225 58.071228  L 91.55555 58.012673  L 92.925875 57.95042  L 94.2962 57.900928  L 95.666525 57.874055  L 97.03685 57.871967  L 98.407175 57.890234  L 99.7775 57.920346  L 101.147825 57.9527  L 102.51815 57.979175  L 103.888475 57.994731  L 105.2588 57.997875  L 106.629125 57.990149  L 107.99945 57.975057  L 109.369775 57.956848  L 110.7401 57.939527  L 112.110425 57.926254  L 113.48075 57.919112  L 114.851075 57.919112  L 116.2214 57.926254  L 117.591725 57.939527  L 118.96205 57.956848  L 120.332375 57.975057  L 121.7027 57.990149  L 123.073025 57.997875  L 124.44335 57.994731  L 125.813675 57.979175  L 127.184 57.9527  L 128.554325 57.920346  L 129.92465 57.890234  L 131.294975 57.871967  L 132.6653 57.874055  L 134.035625 57.900928  L 135.40595 57.95042  L 136.776275 58.012673  L 138.1466 58.071228  L 139.516925 58.106556  L 140.88725 58.101509  L 142.257575 58.047466  L 143.6279 57.949312  L 144.998225 57.827361  L 146.36855 57.714784  L 147.738875 57.650209  L 149.1092 57.666647  L 150.479525 57.779395  L 151.84985 57.976557  L 153.220175 58.215954  L 154.5905 58.431014  L 155.960825 58.546084  L 157.33115 58.498585  L 158.701475 58.262594  L 160.0718 57.866516  L 161.442125 57.397688  L 162.81245 56.989123  L 164.182775 56.788075  L 165.5531 56.911867  L 166.923425 57.402328  L 168.29375 58.193451  L 169.664075 59.105737  L 171.0344 59.875503  L 172.404725 60.219243  L 173.77505 59.921477  L 175.145375 58.921492  L 176.5157 57.369133  L 177.886025 55.626736  L 179.25635 54.205096  L 180.626675 53.632177  L 181.997 54.278965  L 183.367325 56.203028  L 184.73765 59.07314  L 186.107975 62.198123  L 187.4783 64.663416  L 188.848625 65.589318  L 190.21895 64.460192  L 191.589275 61.357541  L 192.9596 56.964886  L 194.329925 52.393502  L 195.70025 48.922854  " clip-path="url(#tut_maps_snaking_anim-pbbf0f82be6)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_3">
+    <path d="M 31.26125 89.246454  L 31.26125 26.617974  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_4">
+    <path d="M 31.26125 89.246454  L 195.70025 89.246454  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-text_10">
+    <g transform="translate(31.26125 11.06) scale(0.086 -0.086)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_maps_snaking_anim-LinLibertineOI-4c" d="M 749 486  C 710 307 608 211 352 192  L 154 173  C 128 147 115 45 141 -13  C 429 -6 659 0 909 0  L 2208 0  C 2374 0 2938 -13 2938 -13  C 3034 346 3174 710 3309 1043  C 3270 1075 3187 1101 3130 1088  C 2950 691 2656 250 2189 250  L 1485 250  C 1331 250 1242 333 1242 480  C 1242 506 1248 538 1254 570  L 1856 3642  C 1888 3821 1990 3910 2253 3936  L 2451 3955  C 2477 3981 2490 4083 2464 4141  C 2176 4134 1946 4128 1696 4128  C 1453 4128 1165 4134 883 4141  C 864 4115 845 3987 864 3955  L 1082 3936  C 1325 3910 1395 3827 1363 3642  L 749 486  z " transform="scale(0.015625)" />
+      <path id="tut_maps_snaking_anim-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="tut_maps_snaking_anim-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+      <path id="tut_maps_snaking_anim-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-4c" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(51.899994 -12.96875) scale(0.7)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(86.645296 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(111.64528 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(150.645265 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(204.845262 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6b" transform="translate(250.545259 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(301.745256 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(328.845247 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-67" transform="translate(383.045244 0.203125)" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-text_11">
+    <g id="tut_maps_snaking_anim-patch_5">
+     <path d="M 164.04825 15.035328  L 195.70025 15.035328  Q 197.83225 15.035328 197.83225 12.903328  L 197.83225 5.260672  Q 197.83225 3.128672 195.70025 3.128672  L 164.04825 3.128672  Q 161.91625 3.128672 161.91625 5.260672  L 161.91625 12.903328  Q 161.91625 15.035328 164.04825 15.035328  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(164.04825 10.984016) scale(0.082 -0.082)" fill="#17365d">
+     <defs>
+      <path id="tut_maps_snaking_anim-LinLibertineOI-72" d="M 1414 1824  L 1466 2048  C 1523 2298 1574 2515 1574 2624  C 1574 2726 1523 2790 1440 2790  C 1235 2790 973 2746 672 2707  C 627 2656 640 2586 678 2528  L 934 2509  C 1011 2502 1050 2445 1050 2381  C 1050 2317 1050 2234 1005 2054  L 646 461  C 621 320 570 211 570 109  C 570 0 627 -64 813 -64  C 1037 -64 1043 211 1101 461  L 1293 1210  C 1600 1766 1958 2362 2106 2362  C 2170 2362 2202 2330 2240 2285  C 2285 2234 2368 2150 2458 2150  C 2630 2150 2746 2336 2746 2509  C 2746 2643 2650 2810 2413 2810  C 2093 2810 1722 2413 1440 1818  L 1414 1824  z " transform="scale(0.015625)" />
+      <path id="tut_maps_snaking_anim-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-3d" transform="translate(51.359995 0)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(122.019977 0)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(177.019962 0)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(223.519946 0)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(245.519931 0)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(292.019916 0)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(338.519901 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_maps_snaking_anim-axes_2">
+   <g id="tut_maps_snaking_anim-patch_6">
+    <path d="M 31.26125 154.893174  L 195.70025 154.893174  L 195.70025 128.294934  L 31.26125 128.294934  L 31.26125 154.893174  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_3">
+    <g id="tut_maps_snaking_anim-xtick_5">
+     <g id="tut_maps_snaking_anim-line2d_10">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="72.22608" y="154.893174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_12">
+      <g transform="translate(64.14283 164.193042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_6">
+     <g id="tut_maps_snaking_anim-line2d_11">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="115.225432" y="154.893174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_13">
+      <g transform="translate(107.142182 164.193042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_7">
+     <g id="tut_maps_snaking_anim-line2d_12">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="158.224783" y="154.893174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_14">
+      <g transform="translate(150.141533 164.193042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_maps_snaking_anim-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-33" transform="translate(123.499954 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_15">
+     <g transform="translate(93.24075 172.520557) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_maps_snaking_anim-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="tut_maps_snaking_anim-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_4">
+    <g id="tut_maps_snaking_anim-ytick_4">
+     <g id="tut_maps_snaking_anim-line2d_13">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="143.884036" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_16">
+      <g transform="translate(18.59375 146.48397) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_5">
+     <g id="tut_maps_snaking_anim-line2d_14">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="128.553177" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_17">
+      <g transform="translate(18.59375 131.15311) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_18">
+     <g transform="translate(14.72125 147.354054) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_maps_snaking_anim-LinLibertineO-2016" d="M 1286 -1306  L 1286 5491  L 1037 5491  L 1037 -1306  L 1286 -1306  z M 634 -1306  L 634 5491  L 384 5491  L 384 -1306  L 634 -1306  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(27.799988 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(79.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(108.468326 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_15">
+    <path d="M 186.891018 152.319151  L 173.725573 151.91259  L 167.081254 151.721552  L 147.036163 151.148576  L 120.111693 150.223879  L 106.954229 149.57391  L 84.684625 147.53079  L 62.812935 145.913387  L 51.949558 145.067489  L 44.299065 143.049697  L 52.982692 141.842988  L 58.049873 141.358203  L 64.783389 140.410681  L 59.169918 139.791985  L 54.773057 139.572346  L 44.607672 139.002583  L 41.41384 137.690875  L 46.811953 136.989162  L 59.71994 135.85822  L 62.355965 134.93123  L 57.367312 134.753293  L 46.251554 134.437982  L 40.070482 133.648237  L 42.110791 133.207742  L 49.29035 132.43499  L 57.289928 131.764387  L 61.026702 131.444136  L 64.290171 130.868958  " clip-path="url(#tut_maps_snaking_anim-p6d8bdb5ecd)" fill="none" stroke="#c7cdd4" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_16">
+    <path d="M 186.891018 152.319151  " clip-path="url(#tut_maps_snaking_anim-p6d8bdb5ecd)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_17">
+    <defs>
+     <path id="tut_maps_snaking_anim-mcdb8e1d892" d="M 0 2.4  C 0.636487 2.4 1.246992 2.147121 1.697056 1.697056  C 2.147121 1.246992 2.4 0.636487 2.4 0  C 2.4 -0.636487 2.147121 -1.246992 1.697056 -1.697056  C 1.246992 -2.147121 0.636487 -2.4 0 -2.4  C -0.636487 -2.4 -1.246992 -2.147121 -1.697056 -1.697056  C -2.147121 -1.246992 -2.4 -0.636487 -2.4 0  C -2.4 0.636487 -2.147121 1.246992 -1.697056 1.697056  C -1.246992 2.147121 -0.636487 2.4 0 2.4  z " stroke-width="0.75" />
+    </defs>
+    <g clip-path="url(#tut_maps_snaking_anim-p6d8bdb5ecd)">
+     <use xlink:href="#tut_maps_snaking_anim-mcdb8e1d892" x="186.891018" y="152.319151" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-patch_7">
+    <path d="M 31.26125 154.893174  L 31.26125 128.294934  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_8">
+    <path d="M 31.26125 154.893174  L 195.70025 154.893174  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_maps_snaking_anim-axes_3">
+   <g id="tut_maps_snaking_anim-patch_9">
+    <path d="M 249.06125 89.246454  L 413.50025 89.246454  L 413.50025 26.617974  L 249.06125 26.617974  L 249.06125 89.246454  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_18">
+    <path d="M 249.06125 57.952336  L 413.50025 57.952336  " clip-path="url(#tut_maps_snaking_anim-pda1037930b)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_5">
+    <g id="tut_maps_snaking_anim-xtick_8">
+     <g id="tut_maps_snaking_anim-line2d_19">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="249.06125" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_19">
+      <g transform="translate(247.3105 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_9">
+     <g id="tut_maps_snaking_anim-line2d_20">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="301.839997" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_20">
+      <g transform="translate(298.375747 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_10">
+     <g id="tut_maps_snaking_anim-line2d_21">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="354.618745" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_21">
+      <g transform="translate(351.154495 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_11">
+     <g id="tut_maps_snaking_anim-line2d_22">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="407.397492" y="89.246454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_22">
+      <g transform="translate(403.933242 98.546322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_23">
+     <g transform="translate(314.00075 106.873837) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_6">
+    <g id="tut_maps_snaking_anim-ytick_6">
+     <g id="tut_maps_snaking_anim-line2d_23">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="85.771796" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_24">
+      <g transform="translate(232.29625 88.371729) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_7">
+     <g id="tut_maps_snaking_anim-line2d_24">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="57.952336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_25">
+      <g transform="translate(236.39375 60.552269) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_8">
+     <g id="tut_maps_snaking_anim-line2d_25">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="30.132876" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_26">
+      <g transform="translate(236.39375 32.73281) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_27">
+     <g transform="translate(228.42375 64.332214) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-28" transform="translate(52.099991 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(81.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-29" transform="translate(129.399963 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_26">
+    <path d="M 249.06125 34.500229  L 250.431575 37.517982  L 251.8019 45.754474  L 253.172225 56.854082  L 254.54255 67.749686  L 255.912875 75.568448  L 257.2832 78.359811  L 258.653525 75.863989  L 260.02385 69.564492  L 261.394175 61.996834  L 262.7645 55.560165  L 264.134825 51.673759  L 265.50515 50.656657  L 266.875475 51.944774  L 268.2458 54.474905  L 269.616125 57.145108  L 270.98645 59.163438  L 272.356775 60.179523  L 273.7271 60.238011  L 275.097425 59.637423  L 276.46775 58.763751  L 277.838075 57.952561  L 279.2084 57.410666  L 280.578725 57.200693  L 281.94905 57.271339  L 283.319375 57.50959  L 284.6897 57.79289  L 286.060025 58.026769  L 287.43035 58.162013  L 288.800675 58.193461  L 290.171 58.146782  L 291.541325 58.061054  L 292.91165 57.973311  L 294.281975 57.908854  L 295.6523 57.878026  L 297.022625 57.878305  L 298.39295 57.899265  L 299.763275 57.928154  L 301.1336 57.954222  L 302.503925 57.971095  L 303.87425 57.97709  L 305.244575 57.974145  L 306.6149 57.966056  L 307.985225 57.956808  L 309.35555 57.949382  L 310.725875 57.945261  L 312.0962 57.9445  L 313.466525 57.946197  L 314.83685 57.949052  L 316.207175 57.951873  L 317.5775 57.953871  L 318.947825 57.954756  L 320.31815 57.954648  L 321.688475 57.953917  L 323.0588 57.952993  L 324.429125 57.952222  L 325.79945 57.95179  L 327.169775 57.951717  L 328.5401 57.951894  L 329.910425 57.95215  L 331.28075 57.952326  L 332.651075 57.952326  L 334.0214 57.95215  L 335.391725 57.951894  L 336.76205 57.951717  L 338.132375 57.95179  L 339.5027 57.952222  L 340.873025 57.952993  L 342.24335 57.953917  L 343.613675 57.954648  L 344.984 57.954756  L 346.354325 57.953871  L 347.72465 57.951873  L 349.094975 57.949052  L 350.4653 57.946197  L 351.835625 57.9445  L 353.20595 57.945261  L 354.576275 57.949382  L 355.9466 57.956808  L 357.316925 57.966056  L 358.68725 57.974145  L 360.057575 57.97709  L 361.4279 57.971095  L 362.798225 57.954222  L 364.16855 57.928154  L 365.538875 57.899265  L 366.9092 57.878305  L 368.279525 57.878026  L 369.64985 57.908854  L 371.020175 57.973311  L 372.3905 58.061054  L 373.760825 58.146782  L 375.13115 58.193461  L 376.501475 58.162013  L 377.8718 58.026769  L 379.242125 57.79289  L 380.61245 57.50959  L 381.982775 57.271339  L 383.3531 57.200693  L 384.723425 57.410666  L 386.09375 57.952561  L 387.464075 58.763751  L 388.8344 59.637423  L 390.204725 60.238011  L 391.57505 60.179523  L 392.945375 59.163438  L 394.3157 57.145108  L 395.686025 54.474905  L 397.05635 51.944774  L 398.426675 50.656657  L 399.797 51.673759  L 401.167325 55.560165  L 402.53765 61.996834  L 403.907975 69.564492  L 405.2783 75.863989  L 406.648625 78.359811  L 408.01895 75.568448  L 409.389275 67.749686  L 410.7596 56.854082  L 412.129925 45.754474  L 413.50025 37.517982  " clip-path="url(#tut_maps_snaking_anim-pda1037930b)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_10">
+    <path d="M 249.06125 89.246454  L 249.06125 26.617974  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_11">
+    <path d="M 249.06125 89.246454  L 413.50025 89.246454  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-text_28">
+    <g transform="translate(249.06125 11.06) scale(0.086 -0.086)" fill="#1c1c1c">
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-4c" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(51.899994 -12.96875) scale(0.7)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(86.645296 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(111.64528 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(150.645265 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(204.845262 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6b" transform="translate(250.545259 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(301.745256 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(328.845247 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-67" transform="translate(383.045244 0.203125)" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-text_29">
+    <g id="tut_maps_snaking_anim-patch_12">
+     <path d="M 381.84825 15.035328  L 413.50025 15.035328  Q 415.63225 15.035328 415.63225 12.903328  L 415.63225 5.260672  Q 415.63225 3.128672 413.50025 3.128672  L 381.84825 3.128672  Q 379.71625 3.128672 379.71625 5.260672  L 379.71625 12.903328  Q 379.71625 15.035328 381.84825 15.035328  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(381.84825 10.984016) scale(0.082 -0.082)" fill="#17365d">
+     <defs>
+      <path id="tut_maps_snaking_anim-LinLibertineO-39" d="M 2144 1869  C 1939 1728 1728 1722 1619 1722  C 992 1722 851 2336 851 2656  C 851 3360 1120 3680 1434 3680  C 1837 3680 2202 3462 2202 2368  C 2202 2221 2182 2048 2144 1869  z M 2086 1632  C 1914 1050 1510 403 659 90  C 659 13 685 -45 736 -77  C 1382 115 1779 384 2138 800  C 2534 1261 2733 1843 2733 2349  C 2733 3648 1997 3904 1504 3904  C 666 3904 320 3091 320 2541  C 320 1990 614 1498 1485 1498  C 1651 1498 1894 1549 2086 1632  z " transform="scale(0.015625)" />
+      <path id="tut_maps_snaking_anim-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" transform="translate(0 0.59375)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-3d" transform="translate(51.359995 0.59375)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(122.019977 0.59375)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(177.019962 0.59375)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(223.519946 0.59375)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(245.519931 0.59375)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-39" transform="translate(292.019916 0.59375)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-37" transform="translate(338.519901 0.59375)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_maps_snaking_anim-axes_4">
+   <g id="tut_maps_snaking_anim-patch_13">
+    <path d="M 249.06125 154.893174  L 413.50025 154.893174  L 413.50025 128.294934  L 249.06125 128.294934  L 249.06125 154.893174  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_7">
+    <g id="tut_maps_snaking_anim-xtick_12">
+     <g id="tut_maps_snaking_anim-line2d_27">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="290.02608" y="154.893174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_30">
+      <g transform="translate(281.94283 164.193042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_13">
+     <g id="tut_maps_snaking_anim-line2d_28">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="333.025432" y="154.893174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_31">
+      <g transform="translate(324.942182 164.193042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_14">
+     <g id="tut_maps_snaking_anim-line2d_29">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="376.024783" y="154.893174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_32">
+      <g transform="translate(367.941533 164.193042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-33" transform="translate(123.499954 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_33">
+     <g transform="translate(311.04075 172.520557) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_8">
+    <g id="tut_maps_snaking_anim-ytick_9">
+     <g id="tut_maps_snaking_anim-line2d_30">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="143.884036" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_34">
+      <g transform="translate(236.39375 146.48397) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_10">
+     <g id="tut_maps_snaking_anim-line2d_31">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="128.553177" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_35">
+      <g transform="translate(236.39375 131.15311) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_36">
+     <g transform="translate(232.52125 147.354054) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(27.799988 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(79.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(108.468326 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_32">
+    <path d="M 404.691018 152.319151  L 391.525573 151.91259  L 384.881254 151.721552  L 364.836163 151.148576  L 337.911693 150.223879  L 324.754229 149.57391  L 302.484625 147.53079  L 280.612935 145.913387  L 269.749558 145.067489  L 262.099065 143.049697  L 270.782692 141.842988  L 275.849873 141.358203  L 282.583389 140.410681  L 276.969918 139.791985  L 272.573057 139.572346  L 262.407672 139.002583  L 259.21384 137.690875  L 264.611953 136.989162  L 277.51994 135.85822  L 280.155965 134.93123  L 275.167312 134.753293  L 264.051554 134.437982  L 257.870482 133.648237  L 259.910791 133.207742  L 267.09035 132.43499  L 275.089928 131.764387  L 278.826702 131.444136  L 282.090171 130.868958  " clip-path="url(#tut_maps_snaking_anim-pc67b598a6a)" fill="none" stroke="#c7cdd4" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_33">
+    <path d="M 404.691018 152.319151  L 391.525573 151.91259  L 384.881254 151.721552  L 364.836163 151.148576  L 337.911693 150.223879  L 324.754229 149.57391  L 302.484625 147.53079  L 280.612935 145.913387  L 269.749558 145.067489  L 262.099065 143.049697  " clip-path="url(#tut_maps_snaking_anim-pc67b598a6a)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_34">
+    <g clip-path="url(#tut_maps_snaking_anim-pc67b598a6a)">
+     <use xlink:href="#tut_maps_snaking_anim-mcdb8e1d892" x="262.099065" y="143.049697" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-patch_14">
+    <path d="M 249.06125 154.893174  L 249.06125 128.294934  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_15">
+    <path d="M 249.06125 154.893174  L 413.50025 154.893174  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_maps_snaking_anim-axes_5">
+   <g id="tut_maps_snaking_anim-patch_16">
+    <path d="M 31.26125 277.886454  L 195.70025 277.886454  L 195.70025 215.257974  L 31.26125 215.257974  L 31.26125 277.886454  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_35">
+    <path d="M 31.26125 246.592336  L 195.70025 246.592336  " clip-path="url(#tut_maps_snaking_anim-pdc72cb6565)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_9">
+    <g id="tut_maps_snaking_anim-xtick_15">
+     <g id="tut_maps_snaking_anim-line2d_36">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="31.26125" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_37">
+      <g transform="translate(29.5105 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_16">
+     <g id="tut_maps_snaking_anim-line2d_37">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="84.039997" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_38">
+      <g transform="translate(80.575747 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_17">
+     <g id="tut_maps_snaking_anim-line2d_38">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="136.818745" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_39">
+      <g transform="translate(133.354495 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_18">
+     <g id="tut_maps_snaking_anim-line2d_39">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="189.597492" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_40">
+      <g transform="translate(186.133242 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_41">
+     <g transform="translate(96.20075 295.513837) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_10">
+    <g id="tut_maps_snaking_anim-ytick_11">
+     <g id="tut_maps_snaking_anim-line2d_40">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="274.411796" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_42">
+      <g transform="translate(14.49625 277.011729) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_12">
+     <g id="tut_maps_snaking_anim-line2d_41">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="246.592336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_43">
+      <g transform="translate(18.59375 249.192269) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_13">
+     <g id="tut_maps_snaking_anim-line2d_42">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="218.772876" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_44">
+      <g transform="translate(18.59375 221.37281) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_45">
+     <g transform="translate(10.62375 252.972214) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-28" transform="translate(52.099991 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(81.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-29" transform="translate(129.399963 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_43">
+    <path d="M 31.26125 221.500413  L 32.631575 224.713895  L 34.0019 233.658569  L 35.372225 246.038765  L 36.74255 258.533779  L 38.112875 267.802368  L 39.4832 271.465402  L 40.853525 268.77675  L 42.22385 260.423236  L 43.594175 248.638244  L 44.9645 236.637341  L 46.334825 227.601307  L 47.70515 223.798651  L 49.075475 225.759176  L 50.4458 232.29298  L 51.816125 240.922062  L 53.18645 248.8908  L 54.556775 254.2543  L 55.9271 256.221346  L 57.297425 255.105244  L 58.66775 252.039905  L 60.038075 248.440435  L 61.4084 245.465157  L 62.778725 243.739555  L 64.14905 243.347718  L 65.519375 243.97786  L 66.8897 245.130461  L 68.260025 246.318034  L 69.63035 247.199307  L 71.000675 247.628017  L 72.371 247.630723  L 73.741325 247.343927  L 75.11165 246.940724  L 76.481975 246.570816  L 77.8523 246.326319  L 79.222625 246.234744  L 80.59295 246.272181  L 81.963275 246.386563  L 83.3336 246.521226  L 84.703925 246.632168  L 86.07425 246.696193  L 87.444575 246.710654  L 88.8149 246.687543  L 90.185225 246.645438  L 91.55555 246.602192  L 92.925875 246.570209  L 94.2962 246.554735  L 95.666525 246.554722  L 97.03685 246.56514  L 98.407175 246.579684  L 99.7775 246.592945  L 101.147825 246.601647  L 102.51815 246.604883  L 103.888475 246.603606  L 105.2588 246.599748  L 106.629125 246.595336  L 107.99945 246.591845  L 109.369775 246.589914  L 110.7401 246.589406  L 112.110425 246.589698  L 113.48075 246.590074  L 114.851075 246.590074  L 116.2214 246.589698  L 117.591725 246.589406  L 118.96205 246.589914  L 120.332375 246.591845  L 121.7027 246.595336  L 123.073025 246.599748  L 124.44335 246.603606  L 125.813675 246.604883  L 127.184 246.601647  L 128.554325 246.592945  L 129.92465 246.579684  L 131.294975 246.56514  L 132.6653 246.554722  L 134.035625 246.554735  L 135.40595 246.570209  L 136.776275 246.602192  L 138.1466 246.645438  L 139.516925 246.687543  L 140.88725 246.710654  L 142.257575 246.696193  L 143.6279 246.632168  L 144.998225 246.521226  L 146.36855 246.386563  L 147.738875 246.272181  L 149.1092 246.234744  L 150.479525 246.326319  L 151.84985 246.570816  L 153.220175 246.940724  L 154.5905 247.343927  L 155.960825 247.630723  L 157.33115 247.628017  L 158.701475 247.199307  L 160.0718 246.318034  L 161.442125 245.130461  L 162.81245 243.97786  L 164.182775 243.347718  L 165.5531 243.739555  L 166.923425 245.465157  L 168.29375 248.440435  L 169.664075 252.039905  L 171.0344 255.105244  L 172.404725 256.221346  L 173.77505 254.2543  L 175.145375 248.8908  L 176.5157 240.922062  L 177.886025 232.29298  L 179.25635 225.759176  L 180.626675 223.798651  L 181.997 227.601307  L 183.367325 236.637341  L 184.73765 248.638244  L 186.107975 260.423236  L 187.4783 268.77675  L 188.848625 271.465402  L 190.21895 267.802368  L 191.589275 258.533779  L 192.9596 246.038765  L 194.329925 233.658569  L 195.70025 224.713895  " clip-path="url(#tut_maps_snaking_anim-pdc72cb6565)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_17">
+    <path d="M 31.26125 277.886454  L 31.26125 215.257974  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_18">
+    <path d="M 31.26125 277.886454  L 195.70025 277.886454  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-text_46">
+    <g transform="translate(31.26125 199.7) scale(0.086 -0.086)" fill="#1c1c1c">
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-4c" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(51.899994 -12.96875) scale(0.7)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(86.645296 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(111.64528 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(150.645265 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(204.845262 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6b" transform="translate(250.545259 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(301.745256 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(328.845247 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-67" transform="translate(383.045244 0.203125)" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-text_47">
+    <g id="tut_maps_snaking_anim-patch_19">
+     <path d="M 164.04825 203.675328  L 195.70025 203.675328  Q 197.83225 203.675328 197.83225 201.543328  L 197.83225 193.900672  Q 197.83225 191.768672 195.70025 191.768672  L 164.04825 191.768672  Q 161.91625 191.768672 161.91625 193.900672  L 161.91625 201.543328  Q 161.91625 203.675328 164.04825 203.675328  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(164.04825 199.624016) scale(0.082 -0.082)" fill="#17365d">
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" transform="translate(0 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-3d" transform="translate(51.359995 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(122.019977 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(177.019962 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(223.519946 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(245.519931 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" transform="translate(292.019916 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" transform="translate(338.519901 0.90625)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_maps_snaking_anim-axes_6">
+   <g id="tut_maps_snaking_anim-patch_20">
+    <path d="M 31.26125 343.533174  L 195.70025 343.533174  L 195.70025 316.934934  L 31.26125 316.934934  L 31.26125 343.533174  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_11">
+    <g id="tut_maps_snaking_anim-xtick_19">
+     <g id="tut_maps_snaking_anim-line2d_44">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="72.22608" y="343.533174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_48">
+      <g transform="translate(64.14283 352.833042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_20">
+     <g id="tut_maps_snaking_anim-line2d_45">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="115.225432" y="343.533174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_49">
+      <g transform="translate(107.142182 352.833042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_21">
+     <g id="tut_maps_snaking_anim-line2d_46">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="158.224783" y="343.533174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_50">
+      <g transform="translate(150.141533 352.833042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-33" transform="translate(123.499954 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_51">
+     <g transform="translate(93.24075 361.160557) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_12">
+    <g id="tut_maps_snaking_anim-ytick_14">
+     <g id="tut_maps_snaking_anim-line2d_47">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="332.524036" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_52">
+      <g transform="translate(18.59375 335.12397) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_15">
+     <g id="tut_maps_snaking_anim-line2d_48">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="31.26125" y="317.193177" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_53">
+      <g transform="translate(18.59375 319.79311) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_54">
+     <g transform="translate(14.72125 335.994054) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(27.799988 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(79.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(108.468326 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_49">
+    <path d="M 186.891018 340.959151  L 173.725573 340.55259  L 167.081254 340.361552  L 147.036163 339.788576  L 120.111693 338.863879  L 106.954229 338.21391  L 84.684625 336.17079  L 62.812935 334.553387  L 51.949558 333.707489  L 44.299065 331.689697  L 52.982692 330.482988  L 58.049873 329.998203  L 64.783389 329.050681  L 59.169918 328.431985  L 54.773057 328.212346  L 44.607672 327.642583  L 41.41384 326.330875  L 46.811953 325.629162  L 59.71994 324.49822  L 62.355965 323.57123  L 57.367312 323.393293  L 46.251554 323.077982  L 40.070482 322.288237  L 42.110791 321.847742  L 49.29035 321.07499  L 57.289928 320.404387  L 61.026702 320.084136  L 64.290171 319.508958  " clip-path="url(#tut_maps_snaking_anim-p6e3838bbd5)" fill="none" stroke="#c7cdd4" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_50">
+    <path d="M 186.891018 340.959151  L 173.725573 340.55259  L 167.081254 340.361552  L 147.036163 339.788576  L 120.111693 338.863879  L 106.954229 338.21391  L 84.684625 336.17079  L 62.812935 334.553387  L 51.949558 333.707489  L 44.299065 331.689697  L 52.982692 330.482988  L 58.049873 329.998203  L 64.783389 329.050681  L 59.169918 328.431985  L 54.773057 328.212346  L 44.607672 327.642583  L 41.41384 326.330875  L 46.811953 325.629162  L 59.71994 324.49822  " clip-path="url(#tut_maps_snaking_anim-p6e3838bbd5)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_51">
+    <g clip-path="url(#tut_maps_snaking_anim-p6e3838bbd5)">
+     <use xlink:href="#tut_maps_snaking_anim-mcdb8e1d892" x="59.71994" y="324.49822" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-patch_21">
+    <path d="M 31.26125 343.533174  L 31.26125 316.934934  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_22">
+    <path d="M 31.26125 343.533174  L 195.70025 343.533174  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_maps_snaking_anim-axes_7">
+   <g id="tut_maps_snaking_anim-patch_23">
+    <path d="M 249.06125 277.886454  L 413.50025 277.886454  L 413.50025 215.257974  L 249.06125 215.257974  L 249.06125 277.886454  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_52">
+    <path d="M 249.06125 246.592336  L 413.50025 246.592336  " clip-path="url(#tut_maps_snaking_anim-pe4144ac473)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke="#c7cdd4" stroke-width="0.9" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_13">
+    <g id="tut_maps_snaking_anim-xtick_22">
+     <g id="tut_maps_snaking_anim-line2d_53">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="249.06125" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_55">
+      <g transform="translate(247.3105 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_23">
+     <g id="tut_maps_snaking_anim-line2d_54">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="301.839997" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_56">
+      <g transform="translate(298.375747 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_24">
+     <g id="tut_maps_snaking_anim-line2d_55">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="354.618745" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_57">
+      <g transform="translate(351.154495 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_25">
+     <g id="tut_maps_snaking_anim-line2d_56">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="407.397492" y="277.886454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_58">
+      <g transform="translate(403.933242 287.186322) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_59">
+     <g transform="translate(314.00075 295.513837) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_14">
+    <g id="tut_maps_snaking_anim-ytick_16">
+     <g id="tut_maps_snaking_anim-line2d_57">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="274.411796" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_60">
+      <g transform="translate(232.29625 277.011729) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_17">
+     <g id="tut_maps_snaking_anim-line2d_58">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="246.592336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_61">
+      <g transform="translate(236.39375 249.192269) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_18">
+     <g id="tut_maps_snaking_anim-line2d_59">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="218.772876" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_62">
+      <g transform="translate(236.39375 221.37281) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_63">
+     <g transform="translate(228.42375 252.972214) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-28" transform="translate(52.099991 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-78" transform="translate(81.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-29" transform="translate(129.399963 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_60">
+    <path d="M 249.06125 221.318795  L 250.431575 224.540834  L 251.8019 233.530972  L 253.172225 246.011557  L 254.54255 258.644362  L 255.912875 268.052022  L 257.2832 271.825634  L 258.653525 269.165447  L 260.02385 260.630778  L 261.394175 248.365341  L 262.7645 235.654158  L 264.134825 225.891967  L 265.50515 221.597224  L 266.875475 223.667225  L 268.2458 231.593405  L 269.616125 243.327172  L 270.98645 255.68087  L 272.356775 265.37112  L 273.7271 269.925683  L 275.097425 268.561924  L 276.46775 262.18296  L 277.838075 253.076582  L 279.2084 244.110628  L 280.578725 237.586863  L 281.94905 234.746447  L 283.319375 235.616844  L 284.6897 239.110153  L 286.060025 243.569568  L 287.43035 247.488216  L 288.800675 249.956595  L 290.171 250.740667  L 291.541325 250.140982  L 292.91165 248.752802  L 294.281975 247.20861  L 295.6523 245.985679  L 297.022625 245.320433  L 298.39295 245.219621  L 299.763275 245.531307  L 301.1336 246.037454  L 302.503925 246.535538  L 303.87425 246.890041  L 305.244575 247.048591  L 306.6149 247.029956  L 307.985225 246.896022  L 309.35555 246.720869  L 310.725875 246.566245  L 312.0962 246.468406  L 313.466525 246.436176  L 314.83685 246.45734  L 316.207175 246.508782  L 317.5775 246.566486  L 318.947825 246.612528  L 320.31815 246.638154  L 321.688475 246.643232  L 323.0588 246.633442  L 324.429125 246.616647  L 325.79945 246.599813  L 327.169775 246.587167  L 328.5401 246.57986  L 329.910425 246.576766  L 331.28075 246.575922  L 332.651075 246.575922  L 334.0214 246.576766  L 335.391725 246.57986  L 336.76205 246.587167  L 338.132375 246.599813  L 339.5027 246.616647  L 340.873025 246.633442  L 342.24335 246.643232  L 343.613675 246.638154  L 344.984 246.612528  L 346.354325 246.566486  L 347.72465 246.508782  L 349.094975 246.45734  L 350.4653 246.436176  L 351.835625 246.468406  L 353.20595 246.566245  L 354.576275 246.720869  L 355.9466 246.896022  L 357.316925 247.029956  L 358.68725 247.048591  L 360.057575 246.890041  L 361.4279 246.535538  L 362.798225 246.037454  L 364.16855 245.531307  L 365.538875 245.219621  L 366.9092 245.320433  L 368.279525 245.985679  L 369.64985 247.20861  L 371.020175 248.752802  L 372.3905 250.140982  L 373.760825 250.740667  L 375.13115 249.956595  L 376.501475 247.488216  L 377.8718 243.569568  L 379.242125 239.110153  L 380.61245 235.616844  L 381.982775 234.746447  L 383.3531 237.586863  L 384.723425 244.110628  L 386.09375 253.076582  L 387.464075 262.18296  L 388.8344 268.561924  L 390.204725 269.925683  L 391.57505 265.37112  L 392.945375 255.68087  L 394.3157 243.327172  L 395.686025 231.593405  L 397.05635 223.667225  L 398.426675 221.597224  L 399.797 225.891967  L 401.167325 235.654158  L 402.53765 248.365341  L 403.907975 260.630778  L 405.2783 269.165447  L 406.648625 271.825634  L 408.01895 268.052022  L 409.389275 258.644362  L 410.7596 246.011557  L 412.129925 233.530972  L 413.50025 224.540834  " clip-path="url(#tut_maps_snaking_anim-pe4144ac473)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_24">
+    <path d="M 249.06125 277.886454  L 249.06125 215.257974  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_25">
+    <path d="M 249.06125 277.886454  L 413.50025 277.886454  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-text_64">
+    <g transform="translate(249.06125 199.7) scale(0.086 -0.086)" fill="#1c1c1c">
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-4c" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(51.899994 -12.96875) scale(0.7)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(86.645296 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-73" transform="translate(111.64528 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(150.645265 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(204.845262 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6b" transform="translate(250.545259 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-69" transform="translate(301.745256 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6e" transform="translate(328.845247 0.203125)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-67" transform="translate(383.045244 0.203125)" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-text_65">
+    <g id="tut_maps_snaking_anim-patch_26">
+     <path d="M 381.84825 203.675328  L 413.50025 203.675328  Q 415.63225 203.675328 415.63225 201.543328  L 415.63225 193.900672  Q 415.63225 191.768672 413.50025 191.768672  L 381.84825 191.768672  Q 379.71625 191.768672 379.71625 193.900672  L 379.71625 201.543328  Q 379.71625 203.675328 381.84825 203.675328  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(381.84825 199.624016) scale(0.082 -0.082)" fill="#17365d">
+     <defs>
+      <path id="tut_maps_snaking_anim-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" transform="translate(0 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-3d" transform="translate(51.359995 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(122.019977 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(177.019962 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(223.519946 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(245.519931 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(292.019916 0.90625)" />
+     <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-38" transform="translate(338.519901 0.90625)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_maps_snaking_anim-axes_8">
+   <g id="tut_maps_snaking_anim-patch_27">
+    <path d="M 249.06125 343.533174  L 413.50025 343.533174  L 413.50025 316.934934  L 249.06125 316.934934  L 249.06125 343.533174  z " fill="none" />
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_15">
+    <g id="tut_maps_snaking_anim-xtick_26">
+     <g id="tut_maps_snaking_anim-line2d_61">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="290.02608" y="343.533174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_66">
+      <g transform="translate(281.94283 352.833042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-36" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_27">
+     <g id="tut_maps_snaking_anim-line2d_62">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="333.025432" y="343.533174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_67">
+      <g transform="translate(324.942182 352.833042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-34" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-xtick_28">
+     <g id="tut_maps_snaking_anim-line2d_63">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m8bdcf7c971" x="376.024783" y="343.533174" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_68">
+      <g transform="translate(367.941533 352.833042) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-33" transform="translate(123.499954 0)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(169.999939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_69">
+     <g transform="translate(311.04075 361.160557) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-72" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-matplotlib.axis_16">
+    <g id="tut_maps_snaking_anim-ytick_19">
+     <g id="tut_maps_snaking_anim-line2d_64">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="332.524036" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_70">
+      <g transform="translate(236.39375 335.12397) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-ytick_20">
+     <g id="tut_maps_snaking_anim-line2d_65">
+      <g>
+       <use xlink:href="#tut_maps_snaking_anim-m41e12fd33f" x="249.06125" y="317.193177" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_maps_snaking_anim-text_71">
+      <g transform="translate(236.39375 319.79311) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_maps_snaking_anim-text_72">
+     <g transform="translate(232.52125 335.994054) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineOI-75" transform="translate(27.799988 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-2016" transform="translate(79.899979 0.203125)" />
+      <use xlink:href="#tut_maps_snaking_anim-LinLibertineO-32" transform="translate(108.468326 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_66">
+    <path d="M 404.691018 340.959151  L 391.525573 340.55259  L 384.881254 340.361552  L 364.836163 339.788576  L 337.911693 338.863879  L 324.754229 338.21391  L 302.484625 336.17079  L 280.612935 334.553387  L 269.749558 333.707489  L 262.099065 331.689697  L 270.782692 330.482988  L 275.849873 329.998203  L 282.583389 329.050681  L 276.969918 328.431985  L 272.573057 328.212346  L 262.407672 327.642583  L 259.21384 326.330875  L 264.611953 325.629162  L 277.51994 324.49822  L 280.155965 323.57123  L 275.167312 323.393293  L 264.051554 323.077982  L 257.870482 322.288237  L 259.910791 321.847742  L 267.09035 321.07499  L 275.089928 320.404387  L 278.826702 320.084136  L 282.090171 319.508958  " clip-path="url(#tut_maps_snaking_anim-p3073cc515e)" fill="none" stroke="#c7cdd4" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_67">
+    <path d="M 404.691018 340.959151  L 391.525573 340.55259  L 384.881254 340.361552  L 364.836163 339.788576  L 337.911693 338.863879  L 324.754229 338.21391  L 302.484625 336.17079  L 280.612935 334.553387  L 269.749558 333.707489  L 262.099065 331.689697  L 270.782692 330.482988  L 275.849873 329.998203  L 282.583389 329.050681  L 276.969918 328.431985  L 272.573057 328.212346  L 262.407672 327.642583  L 259.21384 326.330875  L 264.611953 325.629162  L 277.51994 324.49822  L 280.155965 323.57123  L 275.167312 323.393293  L 264.051554 323.077982  L 257.870482 322.288237  L 259.910791 321.847742  L 267.09035 321.07499  L 275.089928 320.404387  L 278.826702 320.084136  L 282.090171 319.508958  " clip-path="url(#tut_maps_snaking_anim-p3073cc515e)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-line2d_68">
+    <g clip-path="url(#tut_maps_snaking_anim-p3073cc515e)">
+     <use xlink:href="#tut_maps_snaking_anim-mcdb8e1d892" x="282.090171" y="319.508958" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_maps_snaking_anim-patch_28">
+    <path d="M 249.06125 343.533174  L 249.06125 316.934934  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_maps_snaking_anim-patch_29">
+    <path d="M 249.06125 343.533174  L 413.50025 343.533174  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_maps_snaking_anim-pbbf0f82be6">
+   <rect x="31.26125" y="26.617974" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_maps_snaking_anim-p6d8bdb5ecd">
+   <rect x="31.26125" y="128.294934" width="164.439" height="26.59824" />
+  </clipPath>
+  <clipPath id="tut_maps_snaking_anim-pda1037930b">
+   <rect x="249.06125" y="26.617974" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_maps_snaking_anim-pc67b598a6a">
+   <rect x="249.06125" y="128.294934" width="164.439" height="26.59824" />
+  </clipPath>
+  <clipPath id="tut_maps_snaking_anim-pdc72cb6565">
+   <rect x="31.26125" y="215.257974" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_maps_snaking_anim-p6e3838bbd5">
+   <rect x="31.26125" y="316.934934" width="164.439" height="26.59824" />
+  </clipPath>
+  <clipPath id="tut_maps_snaking_anim-pe4144ac473">
+   <rect x="249.06125" y="215.257974" width="164.439" height="62.62848" />
+  </clipPath>
+  <clipPath id="tut_maps_snaking_anim-p3073cc515e">
+   <rect x="249.06125" y="316.934934" width="164.439" height="26.59824" />
+  </clipPath>
+ </defs>
+</svg>
